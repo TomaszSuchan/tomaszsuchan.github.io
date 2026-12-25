@@ -7,11 +7,9 @@
   photo_alt: Alpine speedwell, Veronica alpina, among rocks
   short: How arctic-alpine plants survived the ice ages, and what isolated populations tell us about the past of Europe's mountains.
   text: |
-    Small, isolated populations of mountain plants can be recent arrivals or survivors from the last glaciation. We tell the two apart with genomic data. In the Karkonosze Mountains we showed that *Rhododendron ferrugineum*, long suspected of having been planted, is a glacial relict and native to Poland.
+    Small, isolated populations of mountain plants are the survivors of much larger populations that existed in the last glaciation. In the Karkonosze Mountains we showed that *Rhododendron ferrugineum*, long suspected of having been planted, is a glacial relict and native to Poland. I also collaborate on a project that uses ancient DNA from lake sediments to reconstruct how the flora of the Tatra Mountains and the Sudetes has changed since the last glaciation ([PIONEER](/projects.html#pioneer)).
 
     Since 2025 the [GRIP](/projects.html#grip) project, funded by the National Science Centre (NCN), has extended this approach to the mountain flora of the older, lower massifs north of the Alps, such as the Sudetes. [Marek Malicki](https://zakladbotaniki.uwr.edu.pl/dr-marek-malicki/) from the University of Wrocław is the consortium partner. We use the genomes of living relict plants to estimate when populations separated and how their sizes changed through time.
-
-    Related work compares species across the Alps–Carpathians divide.
 
 - id: ancient-dna
   title: Ancient DNA
@@ -19,7 +17,7 @@
   photo_alt: Lake sediment core sampled for ancient DNA
   short: DNA from lake sediments, plant remains and bones, used to follow vegetation and animals through time.
   text: |
-    Lake sediments keep DNA of the plants that once grew around them. In the [PIONEER](/projects.html#pioneer) project we use this sedimentary ancient DNA (sedaDNA) from high-mountain lakes to reconstruct how the flora of the Tatra Mountains has changed since the last glaciation. Ancient DNA is also part of two palaeoecological projects: one on [the Tatra treeline over the last 2000 years](/projects.html#tatra-treeline) and one on [annually laminated lake sediments in northern Poland](/projects.html#varved-lakes).
+    Lake sediments keep DNA of the plants that once grew around them. In the [PIONEER](/projects.html#pioneer) project led by [Michał Ronikier](https://www.igipz.pan.pl/osoba/show/micha_ronikier.html) we use this sedimentary ancient DNA (sedaDNA) from high-mountain lakes to reconstruct how the flora of the Tatra and Sudety Mountains has changed since the last glaciation. Ancient DNA is also part of three other§ palaeoecological projects: on the [Tatra treeline over the last 2000 years](/projects.html#tatra-treeline), on [the forest of the Anthropocene](/projects.html#anthropocene-forest), and on [annually laminated lake sediments in northern Poland](/projects.html#varved-lakes).
 
     During a Marie Skłodowska-Curie fellowship in Ludovic Orlando's group in Toulouse ([EARLYRIDERS](/projects.html#earlyriders)) I worked on ancient horse genomes and the origin of the modern domestic horse, and adapted hyRAD capture to ancient DNA.
 
@@ -41,8 +39,6 @@
 
     I take part in two projects on such communities in environments sensitive to climate change. [MICROCOSMOS](/projects.html#microcosmos) looks at how snow cover affects nivicolous myxomycetes, soil protists that need snow to complete their life cycle. The other, led by Pamela Rodriguez-Flakus, studies [fungal symbioses in freshwater](/projects.html#freshwater-fungi) and includes fieldwork in the high Andes, where the photo was taken.
 
-    DNA preserved in old lake sediments is described under [Ancient DNA](/research.html#ancient-dna).
-
 - id: migration
   title: Pollen and insect migration
   photo: theme-migration.jpg
@@ -51,7 +47,7 @@
   text: |
     A butterfly is too small for most tracking devices, but it carries pollen from the flowers it has visited. We developed pollen metabarcoding as a way to read that record and reconstruct migration routes.
 
-    With [Gerard Talavera's group](https://www.phylomigrationlab.com/) in Barcelona, Roger Vila and other partners we used it on the painted lady (*Vanessa cardui*): to document a flight of over 4,200 km across the Atlantic, to find the source of the 2019 outbreak, and to help locate the wintering grounds in tropical Africa.
+    With [Gerard Talavera's group](https://www.phylomigrationlab.com/) in Barcelona, Roger Vila and other partners we used it on the painted lady (*Vanessa cardui*): to document a flight of over 4,200 km across the Atlantic, to find the source of the 2019 outbreak in Europe, and to help locate the wintering grounds in tropical Africa.
 
 - id: divides
   title: Butterfly phylogeography and migratory divides
@@ -59,7 +55,7 @@
   photo_alt: Painted lady butterfly on an open hand
   short: How migratory butterflies diversify when no physical barrier separates them.
   text: |
-    Migratory butterflies can cross deserts and seas, so geography alone does not explain how their populations split. With Gerard Talavera and co-workers I study this with population genomics of the painted lady (*Vanessa cardui*) and the African caper whites (*Belenois*).
+    Migratory butterflies can cross deserts and seas, so geography alone does not explain how their populations split. I collaborate on projects led by Gerard Talavera, using population genomics to study phylogeography and factors leading to the diversification of the painted lady (*Vanessa cardui*) and the African caper whites (*Belenois* spp.).
 
     Both show breaks between populations north and south of the equator, where the seasons run in opposite phase. In the painted lady this north–south migratory divide is associated with a chromosomal inversion.
 

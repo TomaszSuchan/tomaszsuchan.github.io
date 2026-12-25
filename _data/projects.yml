@@ -18,7 +18,7 @@
       funder: "National Science Centre (NCN), OPUS, 2024/55/B/NZ8/03193"
       partners: "consortium partner [Marek Malicki](https://zakladbotaniki.uwr.edu.pl/dr-marek-malicki/), University of Wrocław"
       url: https://www.igipz.pan.pl/project_en/events/3_11315.html
-      aim: "To reconstruct the history of the high-mountain flora north of the Alps, in smaller, lower and much older massifs such as the Sudetes. Genomes of living relict plants are used to estimate when populations separated and how their sizes changed through time."
+      aim: "To reconstruct the history of the high-mountain flora north of the Alps, in smaller, lower and so far mostly neglected massifs such as the Sudetes."
 
     - id: apollo
       years: 2021–2028
@@ -27,7 +27,7 @@
       funder: "EU LIFE Programme, LIFE20 NAT/PL/000151"
       partners: "coordinated by the Karkonosze National Park"
       url: https://parnassius-apollo.life/
-      aim: "To restore populations of *Parnassius apollo* in the Sudetes and the White Carpathians and strengthen those in the Austrian Alps, through breeding, reintroduction and habitat corridors. Genetic data describe the diversity of source and reintroduced populations."
+      aim: "To restore populations of *Parnassius apollo* in the Sudetes and the White Carpathians and strengthen those in the Austrian Alps, through breeding, reintroduction and habitat corridors. Genetic data describe the diversity of source and reintroduced populations, the genetic structure of populations in the wild, and help to plan the conservation of this butterfly."
       chapters: ["pieniny-apollo", "apollo-metabolomics", "apollo-metabolomics-lublin"]
 
     - id: riverscape
