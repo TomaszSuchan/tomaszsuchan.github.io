@@ -1,0 +1,234 @@
+# Media coverage, grouped by paper. The page takes the paper's title, authors and journal
+# from publications.yml, using 'doi'.
+# Lists: pap (Nauka w Polsce / Science in Poland), polish, international.
+# Media only: no press releases, institutional news, blogs or aggregators.
+# 'date' and 'lang' are optional. The date is shown as written.
+
+- id: atlantic
+  doi: "10.1038/s41467-024-49079-2"
+  pap:
+    - outlet: "Nauka w Polsce"
+      title: "Motyle mogą pokonać Atlantyk"
+      url: "https://naukawpolsce.pl/aktualnosci/news%2C103381%2Cmotyle-moga-pokonac-atlantyk.html"
+      date: "2024"
+    - outlet: "Nauka w Polsce"
+      title: "Dr Suchan: motyle potrafią przemierzać tysiące kilometrów, ale ich wędrówki są nadal słabo znane"
+      url: "https://naukawpolsce.pl/aktualnosci/news,104632,dr-suchan-motyle-potrafia-przemierzac-tysiace-kilometrow-ale-ich-wedrowki"
+      date: "2024"
+    - outlet: "Science in Poland"
+      title: "Butterflies can travel thousands of kilometres, but their migrations are still poorly known, says researcher"
+      url: "https://scienceinpoland.pl/en/news/news%2C104632%2Cbutterflies-can-travel-thousands-kilometres-their-migrations-are-still-poorly"
+      date: "2024"
+  polish:
+    - outlet: "National Geographic Polska"
+      title: "Niesamowity wyczyn. Właśnie się okazało, że motyle potrafią przelecieć 4200 km i pokonać Atlantyk"
+      url: "https://www.national-geographic.pl/przyroda/niesamowity-wyczyn-wlasnie-sie-okazalo-ze-motyle-potrafia-przeleciec-4200-km-i-pokonac-atlantyk-240626014755/"
+      date: "26 June 2024"
+    - outlet: "Dziennik Naukowy"
+      title: "Motyle potrafią przelecieć ponad 4000 kilometrów przez Atlantyk"
+      url: "https://dzienniknaukowy.pl/motyle-potrafia-przeleciec-ponad-4000-kilometrow-przez-atlantyk"
+      date: "2024"
+    - outlet: "Ekologia.pl"
+      title: "Rusałka osetnik jest w stanie pokonać dystans 4200 km"
+      url: "https://www.ekologia.pl/wiadomosci/to-rekord-w-swiecie-owadow-ten-maly-i-kruchy-motyl-jest-w-stanie-pokonac-dystans-4200-km/"
+      date: "2024"
+  international:
+    - outlet: "The New York Times"
+      title: "Scientists find first evidence that butterflies crossed an ocean"
+      url: "https://www.nytimes.com/2024/06/25/science/butterflies-ocean-migration.html"
+      date: "25 June 2024"
+    - outlet: "CNN"
+      title: "How a group of butterflies flew 2,600 miles across the Atlantic Ocean without stopping"
+      url: "https://www.cnn.com/2024/07/01/science/painted-lady-butterfly-cross-oceans-scn/index.html"
+      date: "1 July 2024"
+    - outlet: "National Geographic"
+      title: "Painted lady butterfly takes one of longest insect journeys ever recorded"
+      url: "https://www.nationalgeographic.com/animals/article/painted-ladies-butterflies-flight-record"
+      date: "2024"
+    - outlet: "Smithsonian Magazine"
+      title: "These stunning butterflies flew 2,600 miles across the Atlantic Ocean without stopping"
+      url: "https://www.smithsonianmag.com/smart-news/these-stunning-butterflies-flew-2600-miles-across-the-atlantic-ocean-without-stopping-180984602/"
+      date: "2024"
+    - outlet: "Live Science"
+      title: "Butterflies cross Atlantic Ocean on 2,600-mile non-stop flight never recorded in any insect before"
+      url: "https://www.livescience.com/animals/butterflies/butterflies-cross-atlantic-ocean-on-2600-mile-non-stop-flight-never-recorded-in-any-insect-before"
+      date: "2024"
+    - outlet: "ScienceAlert"
+      title: "Butterflies can make epic Atlantic Ocean voyages, shocking scientists"
+      url: "https://www.sciencealert.com/butterflies-can-make-epic-atlantic-ocean-voyages-shocking-scientists"
+      date: "2024"
+    - outlet: "Irish Examiner"
+      title: "The journey of the painted lady butterfly that has raised eyebrows"
+      url: "https://www.irishexaminer.com/lifestyle/outdoors/arid-41428036.html"
+      date: "2024"
+    - outlet: "NewsNation"
+      title: "Scientists map transatlantic journey of the painted lady butterfly"
+      url: "https://www.newsnationnow.com/science/painted-lady-butterfly-flight-tracked-south-america/"
+      date: "2024"
+    - outlet: "IFLScience"
+      title: "World-first evidence shows butterflies can fly over 4,000 kilometers across the Atlantic Ocean"
+      url: "https://www.iflscience.com/world-first-evidence-shows-butterflies-can-fly-over-4000-kilometers-across-the-atlantic-ocean-74837"
+      date: "2024"
+    - outlet: "taz"
+      title: "Atlantik überquert: Alter Falter"
+      url: "https://taz.de/Atlantik-ueberquert/!6019107/"
+      date: "2024"
+      lang: German
+    - outlet: "Spektrum der Wissenschaft"
+      title: "Distelfalter: Kleiner Schmetterling auf großer Reise"
+      url: "https://www.spektrum.de/kolumne/distelfalter-kleiner-schmetterling-auf-grosser-reise/2269818"
+      lang: German
+    - outlet: "scinexx"
+      title: "Rekord: Schmetterlinge überqueren den Atlantik"
+      url: "https://www.scinexx.de/news/biowissen/rekord-schmetterlinge-ueberqueren-den-atlantik/"
+      date: "2024"
+      lang: German
+    - outlet: "natur.de"
+      title: "Geflügelte Globetrotter"
+      url: "https://natur.de/artikel/gefluegelte-globetrotter"
+      lang: German
+    - outlet: "elEconomista"
+      title: "Una investigación española descubre cómo una mariposa fue capaz de cruzar el océano Atlántico volando más de 4.200 km"
+      url: "https://www.eleconomista.es/actualidad/noticias/12885853/06/24/una-investigacion-espanola-descubre-como-una-mariposa-fue-capaz-de-cruzar-el-oceano-atlantico-volando-mas-de-4200-km.html"
+      date: "June 2024"
+      lang: Spanish
+    - outlet: "Meteored"
+      title: "Los científicos demuestran que un grupo de mariposas han atravesado volando el océano Atlántico"
+      url: "https://www.meteored.mx/noticias/actualidad/mariposas-han-atravesado-volando-oceano-atlantico.html"
+      date: "2024"
+      lang: Spanish
+
+- id: divide
+  doi: "10.1038/s41467-025-67185-7"
+  international:
+    - outlet: "NPR"
+      title: "This week in science: elephant trunks, butterfly migration and a hot galaxy cluster"
+      url: "https://www.npr.org/2026/01/09/nx-s1-5664849/this-week-in-science-elephant-trunks-butterfly-migration-and-a-hot-galaxy-cluster"
+      date: "9 January 2026"
+
+- id: outbreak
+  doi: "10.1016/j.cub.2024.05.037"
+  international:
+    - outlet: "Nature"
+      title: "A huge outbreak of butterflies hit three continents – here’s why"
+      url: "https://www.nature.com/articles/d41586-024-01653-w"
+      date: "2024"
+    - outlet: "Knowable Magazine"
+      title: "Tracking butterfly’s transcontinental migrations with pollen and citizen scientists"
+      url: "https://knowablemagazine.org/content/article/living-world/2024/butterfly-migration-pollen-tracking"
+      date: "2024"
+    - outlet: "Smithsonian Magazine"
+      title: "Where do butterflies migrate from? Clues can be found in pollen on their bodies"
+      url: "https://www.smithsonianmag.com/science-nature/where-do-butterflies-migrate-from-clues-can-be-found-in-pollen-on-their-bodies-180985507/"
+      date: "2024"
+    - outlet: "Current Biology"
+      title: "Insect ecology: tracking migratory butterflies through pollen (commentary)"
+      url: "https://www.cell.com/current-biology/fulltext/S0960-9822(24)00600-6"
+      date: "2024"
+    - outlet: "Shaastra"
+      title: "Pollen power"
+      url: "https://shaastramag.iitm.ac.in/special-feature/pollen-power"
+    - outlet: "Onda Vasca"
+      title: "Descifran la ruta y el origen de las mariposas migratorias"
+      url: "https://www.ondavasca.com/descifran-la-ruta-y-el-origen-de-las-mariposas-migratorias/"
+      lang: Spanish
+
+- id: wintering
+  doi: "10.1073/pnas.2218280120"
+  international:
+    - outlet: "Science News"
+      title: "The last leg of the longest butterfly migration has now been identified"
+      url: "https://www.sciencenews.org/article/painted-lady-butterfly-migration-identified"
+      date: "2023"
+    - outlet: "BirdGuides"
+      title: "Painted Lady migration mystery solved by researchers"
+      url: "https://www.birdguides.com/articles/invertebrates/painted-lady-migration-mystery-solved-by-researchers/"
+      date: "2023"
+
+- id: horses
+  doi: "10.1038/s41586-021-04018-9"
+  pap:
+    - outlet: "Nauka w Polsce"
+      title: "Naukowcy, m.in. z Polski, ustalili, kto udomowił konie"
+      url: "https://scienceinpoland.pap.pl/aktualnosci/news,89865,naukowcy-min-z-polski-ustalili-kto-udomowil-konie.html"
+      date: "2021"
+  polish:
+    - outlet: "Wprost"
+      title: "Naukowcy odkryli tajemnicę udomowienia koni. Wśród badaczy byli Polacy"
+      url: "https://historia.wprost.pl/odkrycia/10531909/naukowcy-odkryli-tajemnice-udomowienia-koni-wsrod-badaczy-byli-polacy.html"
+      date: "2021"
+    - outlet: "Onet"
+      title: "Kto udomowił konie? Naukowcy ustalili fakty"
+      url: "https://www.onet.pl/turystyka/onetpodroze/naukowcy-ustalili-kto-udomowil-konie/gn7ej4y,07640b54"
+      date: "2021"
+    - outlet: "RMF24"
+      title: "Skąd wziął się koń? Wiemy, gdzie i kiedy został udomowiony"
+      url: "https://www.rmf24.pl/nauka/news-skad-wzial-sie-kon-wiemy-gdzie-i-kiedy-zostal-udomowiony,nId,5593917"
+      date: "2021"
+    - outlet: "WNP.pl"
+      title: "Naukowcy ustalili, kto udomowił konie"
+      url: "https://www.wnp.pl/polityka-i-sondaze/wydarzenia/naukowcy-ustalili-kto-udomowil-konie,169262.html"
+      date: "2021"
+    - outlet: "Archeologia Żywa"
+      title: "Naukowcy odkryli gdzie i kiedy oswojono konie domowe!"
+      url: "https://archeologia.com.pl/czy-w-koncu-wiemy-kto-i-kiedy-udomowil-konie/"
+      date: "2021"
+  international:
+    - outlet: "CNN"
+      title: "The moment domesticated horses changed the course of human history is now revealed"
+      url: "https://edition.cnn.com/2021/10/22/world/domestic-horses-origin-scn/index.html"
+      date: "22 October 2021"
+    - outlet: "Phys.org"
+      title: "Durability, docility genes solve domestic horse origins mystery"
+      url: "https://phys.org/news/2021-10-domestic-horses.html"
+      date: "October 2021"
+    - outlet: "Sci.News"
+      title: "Horses were first domesticated in Western Eurasian steppes more than 4,000 years ago"
+      url: "https://www.sci.news/paleontology/horse-domestication-western-eurasian-steppes-10191.html"
+      date: "2021"
+    - outlet: "Ukrainska Pravda"
+      title: "Вчені простежили походження сучасного коня: коли і де його одомашнили"
+      url: "https://life.pravda.com.ua/society/naukovci-viyavili-shcho-suchasni-odomashneni-koni-poshirilisya-z-teritoriji-ukrajini-302017/"
+      lang: Ukrainian
+
+- id: pollen
+  doi: "10.1111/1755-0998.12948"
+  pap:
+    - outlet: "Nauka w Polsce"
+      title: "Pyłek kwiatowy pomoże poznać trasy migracji motyli"
+      url: "https://naukawpolsce.pl/aktualnosci/news,76890,pylek-kwiatowy-pomoze-poznac-trasy-migracji-motyli.html"
+      date: "2019"
+    - outlet: "Science in Poland"
+      title: "Flower pollen will help identify butterfly migration routes"
+      url: "https://scienceinpoland.pl/en/news/news,76970,flower-pollen-will-help-identify-butterfly-migration-routes.html"
+      date: "2019"
+  polish:
+    - outlet: "Forum Akademickie"
+      title: "Śledzenie migracji owadów dzięki pyłkom roślin"
+      url: "https://forumakademickie.pl/sledzenie-migracji-owadow-dzieki-pylkom-roslin/"
+
+- id: rhododendron
+  doi: "10.1111/jbi.13512"
+  polish:
+    - outlet: "Radio Wrocław"
+      title: "Nasz ci on! Karkonoski różanecznik alpejski zachwycił międzynarodową prasę"
+      url: "https://www.radiowroclaw.pl/articles/view/86951/Nasz-ci-on-Karkonoski-rozanecznik-alpejski-zachwycil-miedzynarodowa-prase"
+    - outlet: "RMF24"
+      title: "Botaniczna ciekawostka w Karkonoszach. Chodzi o różaneczniki"
+      url: "https://www.rmf24.pl/nauka/news-botaniczna-ciekawostka-w-karkonoszach-chodzi-o-rozaneczniki,nId,2468913"
+
+- id: exobasidium
+  doi: "10.5586/asbp.3632"
+  polish:
+    - outlet: "WP Finanse"
+      title: "Niezwykły okaz w Karkonoszach. Grzyb niewidziany w Polsce od 1913 roku"
+      url: "https://finanse.wp.pl/niezwykly-okaz-w-karkonoszach-grzyb-niewidziany-w-polsce-od-1913-roku-6418442805139585a"
+
+- id: toad
+  doi: "10.1038/s41467-024-54933-4"
+  international:
+    - outlet: "Nature India"
+      title: "Invasive toad that reshaped ecosystems across continents"
+      url: "https://www.nature.com/articles/d44151-025-00119-w"
+      date: "2025"
+

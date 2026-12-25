@@ -1,0 +1,210 @@
+# Conference abstracts, talks and posters, newest first. Same fields as books.yml;
+# "note" says whether it was a talk or a poster.
+- authors: "Suchan, T."
+  year: 2026
+  title: "Using museum genomics to guide conservation of the Apollo butterfly in Central Europe"
+  journal_plain: "XIII European Congress of Entomology, Tours, France, 29 June – 3 July 2026"
+  note: talk
+  url: https://parnassius-apollo.life/ece-conference-with-apollo
+
+- authors: "Ślusarczyk, S., Kuś, D., Hajnowski, G., Malicki, M., Suchan, T., Klich, M., Wybraniec, M. & Matkowski, A."
+  id: apollo-metabolomics
+  year: 2026
+  title: "When Apollo lands on a leaf: metabolomic responses of host plants to feeding by *Parnassius apollo* caterpillars"
+  journal_plain: "PSE Young Scientists Meeting 2026, Leicester, UK, 22–24 June 2026. Abstract book, p. 27."
+  url: https://ysm2026.phytochemicalsociety.org/wp-content/uploads/2026/07/PSE-YSM-2026-Abstract-Book.pdf
+
+- authors: "Ślusarczyk, S., Kuś, D., Hajnowski, G., Malicki, M., Suchan, T. & Matkowski, A."
+  id: apollo-metabolomics-lublin
+  year: 2026
+  title: "When Apollo lands on a leaf: metabolomic responses of host plants to feeding by *Parnassius apollo* larvae"
+  journal_plain: "12th International Symposium on Chromatography of Natural Products, Lublin, Poland, 10–13 May 2026. E-book of abstracts, p. 59."
+  url: https://pharmacognosy.org/wp-content/uploads/2026/05/ISCNP_lastb-1.pdf
+
+- authors: "García-Berro, A., Shipilina, D., Backström, N., Suchan, T., Palahí, A., Collins, S. C., Martins, D. J., Pierce, N. E., Vila, R. & Talavera, G."
+  year: 2025
+  title: "Dissecting the genomics of migration in the Painted Lady butterfly"
+  journal_plain: "VI Iberian Congress of Biological Systematics, La Laguna, Tenerife, Spain, 27–30 October 2025. Book of abstracts, p. 86."
+  url: http://hdl.handle.net/10261/413794
+
+- authors: "Janiczek, A., Suchan, T., White, D. M. & Ronikier, M."
+  year: 2025
+  title: "Tatry w perspektywie cyrkumpolarnej. Historia ewolucyjna i biogeografia dębika ośmiopłatkowego (*Dryas octopetala* L.)"
+  title_en: "The Tatras in a circumpolar perspective. Evolutionary history and biogeography of mountain avens (*Dryas octopetala* L.)"
+  journal_plain: "In: Chrobak-Žuffová, A., Mateja, M. B. & Zwijacz-Kozica, T. (eds) VII Konferencja Przyroda Tatrzańskiego Parku Narodowego a Człowiek. Zeszyt abstraktów. PTPNoZ & TPN, Zakopane, 23–25 October 2025. ISBN 978-83-965603-7-7. Abstract 26."
+  note: talk
+  url: https://tpn.gov.pl/konferencje
+
+- authors: "Suchan, T., Janiczek, A. & Ronikier, M."
+  year: 2025
+  title: "W mozaice wysokogórskiego krajobrazu: struktura genetyczna alpejskiej flory Tatr"
+  title_en: "In the mosaic of the high-mountain landscape: genetic structure of the alpine flora of the Tatras"
+  journal_plain: "In: Chrobak-Žuffová, A., Mateja, M. B. & Zwijacz-Kozica, T. (eds) VII Konferencja Przyroda Tatrzańskiego Parku Narodowego a Człowiek. Zeszyt abstraktów. PTPNoZ & TPN, Zakopane, 23–25 October 2025. ISBN 978-83-965603-7-7. Abstract 28."
+  note: talk
+  url: https://tpn.gov.pl/konferencje
+
+- authors: "Ronikier, M., Suchan, T., Janiczek, A., Słowiński, M., Halaś, A., Kędzia, S., Karpowicz, F. & Wacnik, A."
+  year: 2025
+  title: "Sięgając do paleoDNA: kopalny materiał genetyczny z dna tatrzańskich stawów i rekonstrukcja zmian w wysokogórskiej florze Tatr od ostatniego zlodowacenia"
+  title_en: "Reaching for palaeoDNA: fossil genetic material from the bottom of Tatra lakes and the reconstruction of changes in the high-mountain flora of the Tatras since the last glaciation"
+  journal_plain: "In: Chrobak-Žuffová, A., Mateja, M. B. & Zwijacz-Kozica, T. (eds) VII Konferencja Przyroda Tatrzańskiego Parku Narodowego a Człowiek. Zeszyt abstraktów. PTPNoZ & TPN, Zakopane, 23–25 October 2025. ISBN 978-83-965603-7-7. Abstract 33."
+  note: talk
+  url: https://tpn.gov.pl/konferencje
+
+- authors: "Słowiński, M., Sienkiewicz, E., Ronikier, M., Lamentowicz, M., Suchan, T., Gąsiorowski, M. et al."
+  year: 2025
+  title: "Krytyczne przejścia w funkcjonowaniu ekosystemów górskich – paleoekologiczne i współczesne spojrzenie na skutki nagłych zmian klimatycznych w Tatrach na przestrzeni ostatnich 2000 lat – założenia projektu"
+  title_en: "Critical transitions in the functioning of mountain ecosystems – a palaeoecological and modern view of the effects of abrupt climate change in the Tatras over the last 2000 years – project outline"
+  journal_plain: "In: Chrobak-Žuffová, A., Mateja, M. B. & Zwijacz-Kozica, T. (eds) VII Konferencja Przyroda Tatrzańskiego Parku Narodowego a Człowiek. Zeszyt abstraktów. PTPNoZ & TPN, Zakopane, 23–25 October 2025. ISBN 978-83-965603-7-7. Abstract 58."
+  note: poster
+  url: https://tpn.gov.pl/konferencje
+
+- authors: "Ronikier, A., Janik, P., Ronikier, M., Suchan, T., Fijoł, J., Dusza, M. & Pawełek, B."
+  year: 2025
+  title: "Górskie ekosystemy w obliczu globalnego ocieplenia: badania wpływu parametrów pokrywy śnieżnej na zbiorowiska śluzowców przyśnieżnych – wstępne wyniki badań"
+  title_en: "Mountain ecosystems in the face of global warming: effects of snow cover parameters on nivicolous myxomycete communities – preliminary results"
+  journal_plain: "In: Chrobak-Žuffová, A., Mateja, M. B. & Zwijacz-Kozica, T. (eds) VII Konferencja Przyroda Tatrzańskiego Parku Narodowego a Człowiek. Zeszyt abstraktów. PTPNoZ & TPN, Zakopane, 23–25 October 2025. ISBN 978-83-965603-7-7. Abstract 88."
+  note: poster
+  url: https://tpn.gov.pl/konferencje
+
+- authors: "Malicka, M., Kozłowska, W., Suchan, T., Dudek, J., Maj, A., Malicki, M., Matkowski, A. & Zielińska, S."
+  id: rhododendron-micropropagation
+  year: 2025
+  title: "Micropropagation of *Rhododendron ferrugineum* for biodiversity conservation"
+  journal_plain: "PSE Young Scientists Meeting 2025: Trends in Natural Product Research, Wrocław, Poland, 2–6 June 2025. Book of abstracts, p. 115."
+  url: https://konferencje.umw.edu.pl/psewroclaw2025/wp-content/uploads/sites/25/2025/06/the-Book-of-Abstracts_PSE-WRO-2025_corr_pre-final4-6-2025.pdf
+
+- authors: "Suchan, T."
+  year: 2023
+  title: "Genetic research of the Apollo butterfly as part of the LIFE Apollo2020 project"
+  journal_plain: "Apollo butterfly – research, protection, and monitoring, Červený Kláštor, Slovakia, 19–20 October 2023"
+  note: talk
+  url: https://parnassius-apollo.life/october-2023-was-a-month-of-conferences
+
+- authors: "Vondřejc, T. E. & Suchan, T."
+  year: 2023
+  title: "Conservation of *Parnassius apollo* in Poland, Czech Republic and Austria (LIFE APOLLO2020)"
+  journal_plain: "XII European Congress of Entomology, Heraklion, Greece, 16–20 October 2023"
+  note: poster
+  url: https://parnassius-apollo.life/life-apollo2020-is-present-at-the-xii-european-congress-of-entomology-2023
+
+- authors: "Suchan, T."
+  year: 2023
+  title: "Conservation of *Parnassius apollo* in Poland, Czech Republic and Austria (LIFE APOLLO2020)"
+  journal_plain: "Biology of Butterflies 2023, Prague, Czech Republic, 10–13 July 2023. Poster P-10"
+  url: https://ae274d1d80.clvaw-cdnwnd.com/f19627f99934f9b6767187bcc1ace5f0/200002337-5e86b5e86f/bob-2023-final-programme.pdf
+
+- authors: "Talavera, G., Gorki, J. L., Toro-Delgado, E., López-Mañas, R., Reich, M. S., Menchetti, M., Domingo-Marimon, C., Sáez, L., Pierce, N. E., Vila, R., Bataille, C. P. & Suchan, T."
+  year: 2023
+  title: "Migration ecology in insects: integrative approaches to trace long-distance movements of the Painted Lady butterfly (*Vanessa cardui*)"
+  journal_plain: "EGU General Assembly 2023, Vienna, Austria. Abstract EGU23-11884."
+  doi: 10.5194/egusphere-egu23-11884
+
+- authors: "Ronikier, M., Suchan, T., Izworska, K., Wacnik, A., Słowiński, M. & Alsos, I. G."
+  year: 2022
+  title: "Palaeogenomics of the Central European refugia: spatio-temporal dynamics of the arctic-alpine flora between northern and temperate latitudes – a new project"
+  journal_plain: "8th Polish Evolutionary Conference, Toruń, Poland, 19–21 September 2022"
+  note: poster
+
+- authors: "Ronikier, M., Suchan, T., Izworska, K., Wacnik, A., Słowiński, M. & Alsos, I. G."
+  year: 2022
+  title: "Palaeogenomics of the Central European refugia: spatio-temporal dynamics of the arctic-alpine flora between northern and temperate latitudes – a new project"
+  journal_plain: "Biogeography of the Carpathians – the 3rd International Symposium, Prague, Czech Republic, 12–14 September 2022"
+  note: poster
+
+- authors: "Bubel, K., Malicki, M., Malicka, M. & Suchan, T."
+  year: 2022
+  title: "Zmiany fenologii reliktowych gatunków roślin górskich w Karkonoszach w odpowiedzi na postępującego ocieplenie klimatu"
+  title_en: "Phenology changes of relict species of mountain plants in the Karkonosze Mountains as a response to global warming"
+  journal_plain: "In: Szczepkowski, A., Sułkowska, M. & Marciszewska, K. (eds) Streszczenia referatów i plakatów LIX Zjazdu w Stulecie Polskiego Towarzystwa Botanicznego. Polskie Towarzystwo Botaniczne & Wydawnictwo SGGW, Warszawa, p. 146."
+  url: https://pbsociety.org.pl/repository/bitstream/handle/20.500.12333/320/2022.0003.pdf
+
+- authors: "Suchan, T., Wagner, S., Calvière-Tonasso, L., Chauvey, L., Schiavinato, S., ERC Pegasus Consortium & Orlando, L."
+  year: 2021
+  title: "Ancient DNA capture using RNA hyRAD probes"
+  journal_plain: "ISBA9 – 9th International Symposium on Biomolecular Archaeology, Toulouse, France, 1–4 June 2021"
+  note: talk
+
+- authors: "Suchan, T., Malicki, M., Ronikier, M. & Pusz, W."
+  year: 2019
+  title: "*Rhododendron ferrugineum* L. (Ericaceae), a glacial relict new to the Karkonosze Mts."
+  journal_plain: "Krkonoše/Karkonosze Mountains. Nature and People, Špindlerův Mlýn, Czech Republic, 11–13 September 2019"
+  note: poster
+
+- authors: "Tkach, N., Röser, M., Suchan, T., Cieślak, E., Schönswetter, P. & Ronikier, M."
+  year: 2018
+  title: "Contrasting origins of two mountain endemics: *Saxifraga wahlenbergii* (Western Carpathians) and *S. styriaca* (Eastern Alps)"
+  journal_plain: "18th Austrian Botanical Conference and 24th International Symposium on Biodiversity and Evolutionary Biology of the German Society for Plant Sciences, Klagenfurt am Wörthersee, Austria, 19–22 September 2018"
+
+- authors: "Talavera, G., Suchan, T., Bataille, C., Pierce, N. E. & Vila, R."
+  year: 2018
+  title: "Investigating the worldwide migrations of the Painted Lady butterfly (*Vanessa cardui*) through integrative research"
+  journal_plain: "8th International Conference on the Biology of Butterflies, Bangalore, India, 11–14 June 2018"
+  note: talk
+
+- authors: "Saługa, M., Ochyra, R., Suchan, T. & Ronikier, M."
+  year: 2017
+  title: "Insights into biogeographical patterns of the Antarctic moss flora inferred from DNA-based phylogeny of southern pan-temperate *Drepanocladus longifolius*, and pan-Antarctic endemic *Syntrichia sarconeurum*"
+  journal_plain: "Interdisciplinary Polar Studies in Poland, Warsaw, Poland, 17–19 November 2017"
+  note: poster
+
+- authors: "Suchan, T., Talavera, G., Ronikier, M. & Vila, R."
+  year: 2017
+  title: "Pollen metabarcoding unravels long-distance migrations of the Painted Lady Butterfly"
+  journal_plain: "31st Annual Meeting of the Scandinavian Pollination Ecologists (SCAPE 2017), Drøbak, Norway, 26–29 October 2017"
+  note: talk
+
+- authors: "Ronikier, M., Gielly, L., Suchan, T. & Mráz, P."
+  year: 2017
+  title: "Evolutionary history of a high-mountain plant *Hypochaeris uniflora* (Asteraceae): the Carpathians as ancestral area and colonization source of the Alps and the Sudetes"
+  journal_plain: "Biogeography of the Carpathians – Evolution of Biodiversity in a Spatiotemporal Context, Cluj-Napoca, Romania, 28–30 September 2017"
+  note: talk
+
+- authors: "Koubínová, D., Dincă, V., Dapporto, L., Vodă, R., Suchan, T., Vila, R. & Alvarez, N."
+  year: 2017
+  title: "Conservation biology of specific biotic interactions: the case of the lycaenid butterfly *Maculinea alcon*"
+  journal_plain: "Biology 17, Bern, Switzerland, 2–3 February 2017"
+  note: flash talk and poster
+  url: https://iris.unito.it/handle/2318/1658969
+
+- authors: "Ronikier, M., Ochyra, R., Saługa, M. & Suchan, T."
+  year: 2016
+  title: "Evolution and historical range dynamics of the Antarctic terrestrial biota in the light of detailed phylogeographical analysis of endemic moss species: a new project"
+  journal_plain: "57th Congress of the Polish Botanical Society, Lublin, Poland, 27 June – 3 July 2016"
+  note: poster
+
+- authors: "Alvarez, N., Genevest, R. & Suchan, T."
+  year: 2015
+  title: "Comparative performance of three protocols for DNA extraction from millennial macrofossils of *Abies alba* and first insights into probe-based hybrid-capture of DNA fragments in a RADseq perspective"
+  journal_plain: "Plant aDNA workshop at WSL, Birmensdorf, Switzerland, 19–20 March 2015"
+  note: talk
+
+- authors: "Suchan, T., Ronikier, M. & Alvarez, N."
+  year: 2013
+  title: "Identifying landscape factors influencing spatial genetic structure of a mountain plant – a comparative approach across four European mountain massifs"
+  journal_plain: "Biogeography of the Carpathians – Evolution of Biodiversity in a Spatiotemporal Context, Kraków, Poland, 26–28 September 2013"
+  note: poster
+
+- authors: "Suchan, T. & Alvarez, N."
+  year: 2013
+  title: "Unravelling landscape factors shaping spatial genetic structures of species involved in a specific plant-insect mutualism"
+  journal_plain: "XIV Congress of the European Society for Evolutionary Biology, Lisbon, Portugal, 19–24 August 2013"
+  note: poster
+
+- authors: "Suchan, T."
+  year: 2013
+  title: "Metabarcoding of plant-pollinator interactions"
+  journal_plain: "Second Metabarcoding Spring School in Crete, Heraklion, Greece, 13–17 May 2013"
+  note: talk
+
+- authors: "Suchan, T."
+  year: 2010
+  title: "Pollination biology of European globeflower *Trollius europaeus* in isolated populations in Lower Silesia, Poland"
+  journal_plain: "SymBioZa (symposium on pollination biology), Kazimierz nad Wisłą, Poland, 9 April 2010"
+  note: talk
+
+- authors: "Suchan, T."
+  year: 2009
+  title: "Effects of habitat fragmentation on interactions between *Trollius europaeus* and its specific pollinators *Chiastocheta*"
+  journal_plain: "Interspecific interactions on different levels of organisation – individual, population and biocenosis, Krasnobród, Poland, May 2009"
+  note: talk

@@ -1,0 +1,170 @@
+# Projects page. Text fields take Markdown.
+# 'papers' lists DOIs from publications.yml or publications_local.yml; the page fills in the rest.
+# Papers are assigned by the grant number in the paper's funding record, except those
+# marked "by topic". Only funded projects go here; collaborations
+# are themes on the Research page (themes.yml).
+# 'chapters' does the same for entries without a DOI, using the 'id' from books.yml or conferences.yml.
+# 'funder_url' links to the funder's page for the grant, 'url' to the institute's or project's own page.
+# Two groups, shown in the order of this file; within each, newest start year first.
+
+- group: As principal investigator
+  id: pi
+  items:
+    - id: grip
+      funder_url: https://projekty.ncn.gov.pl/index.php?projekt_id=636680
+      years: 2025–2029
+      title: "GRIP: Glacial relicts as a window into the past – comparative insights into phylogeography of the European mountain flora"
+      role: "Principal investigator"
+      funder: "National Science Centre (NCN), OPUS, 2024/55/B/NZ8/03193"
+      partners: "consortium partner [Marek Malicki](https://zakladbotaniki.uwr.edu.pl/dr-marek-malicki/), University of Wrocław"
+      url: https://www.igipz.pan.pl/project_en/events/3_11315.html
+      aim: "To reconstruct the history of the high-mountain flora north of the Alps, in smaller, lower and much older massifs such as the Sudetes. Genomes of living relict plants are used to estimate when populations separated and how their sizes changed through time."
+
+    - id: apollo
+      years: 2021–2028
+      title: "LIFE Apollo2020: Conservation of *Parnassius apollo* in Poland, Czechia and Austria"
+      role: "Principal investigator at the Institute of Geography and Spatial Organization PAS"
+      funder: "EU LIFE Programme, LIFE20 NAT/PL/000151"
+      partners: "coordinated by the Karkonosze National Park"
+      url: https://parnassius-apollo.life/
+      aim: "To restore populations of *Parnassius apollo* in the Sudetes and the White Carpathians and strengthen those in the Austrian Alps, through breeding, reintroduction and habitat corridors. Genetic data describe the diversity of source and reintroduced populations."
+      chapters: ["pieniny-apollo", "apollo-metabolomics", "apollo-metabolomics-lublin"]
+
+    - id: riverscape
+      years: 2020–2025
+      title: "RIVERSCAPE: Genetic structure of riparian forests' plant populations in river networks"
+      role: "Consortium partner"
+      funder: "National Science Centre (NCN), OPUS, 2019/35/B/NZ8/01901"
+      partners: "consortium led by Remigiusz Pielech"
+      funder_url: https://projekty.ncn.gov.pl/index.php?projekt_id=462014
+      aim: "To find out how topography and hydrology shape the genetic structure and diversity of riparian forest plants, and what spatial patterns this diversity forms across whole river networks."
+      papers: ["10.1111/nph.71821", "10.1111/geb.70010"]
+
+    - id: earlyriders
+      years: 2018–2020
+      title: "EARLYRIDERS: Tracking the temporal and geographic origins of modern domestic horses"
+      role: "Marie Skłodowska-Curie fellow"
+      funder: "Horizon 2020, 797449"
+      partners: "host Ludovic Orlando, Université Paul Sabatier, Toulouse"
+      funder_url: https://cordis.europa.eu/project/id/797449
+      aim: "To establish when and where modern domestic horses originated, using ancient DNA, and to make genome-wide capture of ancient samples cheaper with hyRAD."
+      papers: ["10.1111/1755-0998.13619", "10.1038/s41586-021-04018-9", "10.1111/1755-0998.13518"]
+
+    - id: rhododendron
+      years: 2017–2018
+      title: "*Rhododendron ferrugineum* in the Karkonosze Mountains"
+      role: "Principal investigator"
+      funder: "Forest Fund, Poland, two grants"
+      url: https://kpnmab.pl/botaniczne-odkrycie-w-karkonoszach-1711/n
+      aim: "To determine the origin and ecology of the only Polish population of the species, and to prepare its restitution and secure its gene pool."
+      papers: ["10.5586/asbp.3634", "10.5586/asbp.3632", "10.1111/jbi.13512"]
+
+    - id: trollius
+      years: 2010–2013
+      title: "Effects of habitat fragmentation on pollination biology of *Trollius europaeus* in Lower Silesia, Poland"
+      role: "Principal investigator"
+      funder: "Ministry of Science and Higher Education, Poland, N N304 396139"
+      aim: "To test how habitat fragmentation affects the pollination of *Trollius europaeus* in Lower Silesia."
+      papers: ["10.1111/eea.12348", "10.1002/ece3.1544"]
+
+- group: As team member
+  id: member
+  items:
+    - id: varved-lakes
+      years: 2026–2029
+      title: "Environmental impacts of the mid-Holocene climate transition in N Poland: trends and events in varved lake sediments"
+      role: "Team member"
+      funder: "National Science Centre (NCN), OPUS, 2025/57/B/ST10/04296"
+      partners: "PI Achim Brauer, Institute of Geography and Spatial Organization PAS"
+      funder_url: https://projekty.ncn.gov.pl/index.php?projekt_id=653798
+      aim: "To find out how lakes and their surroundings in northern Poland responded to warming and cooling between 6500 and 2000 years ago, and to the first farming communities. The annually laminated sediments of lakes Czechowskie and Głęboczek allow reconstructions down to single seasons; sedimentary ancient DNA is one of the methods."
+
+    - id: anthropocene-forest
+      years: 2026–2029
+      title: "Forest of the Anthropocene: the role of *Pinus sylvestris* in the formation of modern states, societies and environments in the 18th and 19th centuries"
+      role: "Team member"
+      funder: "National Science Centre (NCN), OPUS LAP, 2024/55/I/HS3/02551"
+      partners: "PI Tomasz Związek, Institute of Geography and Spatial Organization PAS"
+      funder_url: https://projekty.ncn.gov.pl/index.php?projekt_id=635100
+      aim: "To study how pine monocultures replaced naturally growing forests in the Polish and Czech lands around 1800, and what this meant for states, rural people and ecosystems. The project joins historical and cartographic sources with palaeoecology, genetics and tree-ring research."
+
+    - id: tatra-treeline
+      years: 2024–2028
+      title: "Critical transition between resilience and disturbances in upper treeline ecosystems over the last 2000 years in the Tatra Mountains – an ecological and palaeoecological perspective"
+      role: "Team member"
+      funder: "National Science Centre (NCN), OPUS, 2023/49/B/ST10/03175"
+      partners: "PI Michał Słowiński, Institute of Geography and Spatial Organization PAS"
+      funder_url: https://projekty.ncn.gov.pl/index.php?projekt_id=589507
+      url: https://www.igipz.pan.pl/project_en/events/3_10991.html
+      aim: "To trace how climate varied over the last 2000 years and how the landscape of the Tatra Mountains responded, especially to droughts and the disturbances that came with them. High-resolution palaeoecological analyses are combined with geochemical data and ancient DNA."
+
+    - id: freshwater-fungi
+      funder_url: https://projekty.ncn.gov.pl/index.php?projekt_id=540703
+      years: 2022–2026
+      title: "Environmentally sensitive fungal symbioses for the eco-evolutionary study of freshwater aquatic ecosystems and their resilience to climate change using high-throughput sequencing"
+      role: "Team member"
+      funder: "National Science Centre (NCN), OPUS, 2021/43/B/NZ8/02902"
+      partners: "PI Pamela Rodriguez-Flakus, W. Szafer Institute of Botany PAS"
+      aim: "To use high-throughput sequencing to study environmentally sensitive fungal symbioses in freshwater, and what they say about the resilience of these ecosystems to climate change. One result so far is *Gyalidea lluxitensis*, a new freshwater lichen from submerged granite at almost 4,900 m in the Bolivian Andes."
+      papers: ["10.1007/s13225-025-00556-z"]
+
+    - id: microcosmos
+      funder_url: https://projekty.ncn.gov.pl/index.php?projekt_id=497835
+      years: 2022–2025
+      title: "MICROCOSMOS: Mountain ecosystems facing global warming: study of impact of snow cover parameters on microbial communities of nivicolous myxomycetes"
+      role: "Team member"
+      funder: "National Science Centre (NCN), 2020/39/I/NZ8/03262"
+      partners: "PIs Anna Ronikier, W. Szafer Institute of Botany PAS, and Martin Schnittler, University of Greifswald"
+      url: https://botany.edu.pl/en/research-results-en/projects-en/foreign-projects-en/964-microcosmos-mountain-ecosystems-facing-global-warming-study-of-impact-of-snow-cover-parameters-on-microbial-communities-of-nivicolous-myxomycetes-en
+      aim: "To predict how changes in mountain snow cover will affect nivicolous myxomycetes, soil protists that need snow to complete their life cycle. Gradients of altitude and latitude, from stable mountain snowpack to short-lived lowland snow, stand in for a warming climate."
+
+    - id: pioneer
+      funder_url: https://projekty.ncn.gov.pl/index.php?projekt_id=484351
+      years: 2021–2025
+      title: "PIONEER: Palaeogenomics of Central European refugia: spatio-temporal dynamics of arctic-alpine flora at the interplay of northern and temperate latitudes"
+      role: "Team member"
+      funder: "National Science Centre (NCN), 2020/37/B/NZ8/03307"
+      partners: "PI Michał Ronikier"
+      url: https://botany.edu.pl/en/research-results-en/projects-en/national-projects-en/442-pioneer-palaeogenomics-of-central-european-refugia-spatio-temporal-dynamics-of-arctic-alpine-flora-at-the-interplay-of-northern-and-temperate-latitudes-en
+      aim: "To examine the role of the Central European mountains in preserving arctic-alpine plants from the last glaciation to the present, and to identify the areas from which today's northern populations came. Ancient DNA from the sediments of high-mountain lakes is used to reconstruct past plant communities in the Tatra Mountains."
+      # Kosmos 2024 is by topic
+      papers: ["10.1007/s00035-026-00380-4", "10.1111/jbi.15122", "10.12775/KOSMOS.2024.004"]
+
+    - id: antarctic
+      funder_url: https://projekty.ncn.gov.pl/index.php?projekt_id=294272
+      years: 2016–2019
+      title: "Evolution and past range dynamics of the terrestrial Antarctic biota: insights from next-generation phylogeography of endemic mosses"
+      role: "Team member"
+      funder: "National Science Centre (NCN), OPUS, 2015/17/B/NZ8/02475"
+      partners: "PI Michał Ronikier"
+      url: https://botany.edu.pl/en/research-results-en/projects-en/national-projects-en/469-evolution-and-past-range-dynamics-of-the-terrestrial-antarctic-biota-insights-from-next-generation-phylogeography-of-endemic-mosses-en
+      aim: "To trace the evolution and past ranges of Antarctic land organisms through the phylogeography of endemic mosses."
+      papers: ["10.5586/asbp.3598"]
+
+    - id: sex-chromosomes
+      funder_url: https://data.snf.ch/grants/grant/147625
+      years: 2016–2018
+      title: "The evolutionary genomics of recombining sex chromosomes"
+      role: "Team member"
+      funder: "Swiss National Science Foundation, Sinergia, CRSII3_147625"
+      partners: "with John Pannell, University of Lausanne; PIs Nicolas Perrin, Mark Kirkpatrick and John Pannell"
+      aim: "To combine evolutionary models with genetic and genomic studies of young sex chromosomes in non-model organisms."
+
+    - id: range-contraction
+      funder_url: https://data.snf.ch/grants/grant/144870
+      years: 2014–2016
+      title: "Consequences of species range contraction on the genetic diversity of cold-adapted organisms"
+      role: "Team member"
+      funder: "Swiss National Science Foundation, PP00P3_144870"
+      partners: "PI Nadir Alvarez, University of Lausanne"
+      aim: "To measure what shrinking ranges do to the genetic diversity of cold-adapted species. hyRAD, which recovers genomic data from museum specimens, was developed with support from this grant."
+      papers: ["10.1038/s41598-017-16069-y", "10.1038/s41598-017-12938-8", "10.1098/rspb.2017.0208", "10.1111/2041-210X.12785", "10.1016/j.ympev.2017.06.012", "10.1093/molbev/msw038", "10.1111/nph.14221", "10.1098/rsos.160226", "10.1371/journal.pone.0151651", "10.1111/eea.12348", "10.1002/ece3.1544"]
+
+    - id: dryade
+      years: 2012–2016
+      title: "DRYADE: The fate of ecological interactions in a changing climate: using next-generation sequencing technologies to unravel adaptive and historical processes in a community of interrelated arctic-alpine organisms"
+      role: "Team member"
+      funder: "Polish-Swiss Research Programme, PSPB-161/2010"
+      partners: "PI Michał Ronikier"
+      aim: "To separate adaptive from historical processes in a community of interrelated arctic-alpine organisms with genomic data."
+      papers: ["10.1186/s12862-019-1355-x", "10.1016/j.ympev.2017.06.012", "10.1371/journal.pone.0151651", "10.1111/eea.12348", "10.1002/ece3.1544"]

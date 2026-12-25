@@ -1,0 +1,16 @@
+---
+layout: page
+title: Publications
+---
+<p>Also on {% for p in site.profiles limit:2 %}<a href="{{ p.url }}">{{ p.title }}</a>{% unless forloop.last %} and {% endunless %}{% endfor %}. Jump to <a href="#local">Polish journals</a>, <a href="#books">books and chapters</a> or <a href="#conferences">conference talks and posters</a>.</p>
+{% assign years = site.data.publications | group_by: "year" %}
+{% for y in years %}
+<section class="year"><h2 id="y{{ y.name }}">{{ y.name }}</h2>
+<ol class="pubs">{% for p in y.items %}{% include pub.html p=p %}{% endfor %}</ol></section>
+{% endfor %}
+<h2 id="local">In Polish journals</h2>
+<ol class="pubs">{% for p in site.data.publications_local %}{% include pub.html p=p %}{% endfor %}</ol>
+<h2 id="books">Books and chapters</h2>
+<ol class="pubs">{% for p in site.data.books %}{% include pub.html p=p %}{% endfor %}</ol>
+<h2 id="conferences">Conference abstracts, talks and posters</h2>
+<ol class="pubs">{% for p in site.data.conferences %}{% include pub.html p=p %}{% endfor %}</ol>

@@ -1,0 +1,8 @@
+{%- if include.items -%}
+<h3>{{ include.title }}</h3>
+<ul class="press">
+{%- for i in include.items %}
+<li><span class="o">{{ i.outlet }}</span><span><a href="{{ i.url }}"{% if i.lang == "German" %} hreflang="de"{% elsif i.lang == "Spanish" %} hreflang="es"{% endif %}>{{ i.title }}</a>{% if i.date or i.lang %} <span class="m">{{ i.date }}{% if i.date and i.lang %}, {% endif %}{% if i.lang %}in {{ i.lang }}{% endif %}</span>{% endif %}</span></li>
+{%- endfor %}
+</ul>
+{%- endif -%}

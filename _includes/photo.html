@@ -1,0 +1,15 @@
+{%- comment -%}
+Shows assets/images/<file> if it exists, otherwise an empty labelled frame.
+Usage: {% include photo.html file="portrait.jpg" alt="..." shape="square" caption="..." %}
+shape: wide | landscape | square
+{%- endcomment -%}
+{%- assign p = "/assets/images/" | append: include.file -%}
+{%- assign hit = site.static_files | where: "path", p | first -%}
+<figure class="photo {{ include.shape | default: 'landscape' }}">
+{%- if hit -%}
+<img src="{{ p | relative_url }}" alt="{{ include.alt | escape }}">
+{%- else -%}
+<div class="empty"><span>{{ include.file }}</span></div>
+{%- endif -%}
+{%- if include.caption and hit -%}<figcaption>{{ include.caption }}</figcaption>{%- endif -%}
+</figure>

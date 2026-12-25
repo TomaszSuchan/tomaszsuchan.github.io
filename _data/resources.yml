@@ -1,0 +1,51 @@
+- group: Software and pipelines
+  items:
+    - {title: phylogeo-snakemake, url: "https://github.com/TomaszSuchan/phylogeo-snakemake", text: "GitHub. Snakemake pipeline for population genetics and phylogeography from ipyrad output (VCF and .loci files)."}
+    - {title: ipyrad-snakemake, url: "https://github.com/TomaszSuchan/ipyrad-snakemake", text: "GitHub. ipyrad assembly workflow, including tests of clustering thresholds on a subset of samples."}
+    - {title: extract-invariant-vcf, url: "https://github.com/TomaszSuchan/extract-invariant-vcf", text: "GitHub. Merges invariant and polymorphic sites from an ipyrad .loci file into one all-sites VCF, as needed by pixy."}
+    - {title: sedaDNA-snakemake, url: "https://github.com/TomaszSuchan/sedaDNA-snakemake", text: "GitHub. Metabarcoding pipeline for sedimentary ancient DNA, based on OBITools."}
+    - {title: pollen-metabarcoding, url: "https://github.com/TomaszSuchan/pollen-metabarcoding", text: "GitHub. Files for pollen metabarcoding analyses."}
+
+- group: Laboratory protocols
+  items:
+    - {title: hyRAD wet-lab protocol, url: "https://github.com/TomaszSuchan/hyRAD", text: "GitHub. Protocol accompanying the original hyRAD paper."}
+    - {title: opentrons-hyRAD, url: "https://github.com/TomaszSuchan/opentrons-hyRAD", text: "GitHub. Hybridization capture and wash protocol for the Opentrons pipetting robot."}
+    - {title: hyRAD RNA probes preparation and capture, url: "https://doi.org/10.17504/protocols.io.bywxpxfn", text: "protocols.io. With Ludovic Orlando."}
+    - {title: hyRAD for birds, url: "https://doi.org/10.17504/protocols.io.mt2c6qe", text: "protocols.io. With George Olah and Nicola Aitken."}
+    - {title: ddRADseq for animal population genomics, url: "https://doi.org/10.17504/protocols.io.kxygx3nzwg8j/v1", text: "protocols.io. With Christophe Dufresnes and others."}
+    - {title: Pollen metabarcoding, url: "https://doi.org/10.17504/protocols.io.sp2edqe", text: "protocols.io."}
+    - {title: ITS2 metabarcoding, url: "https://doi.org/10.17504/protocols.io.vdye27w", text: "protocols.io."}
+
+- group: Datasets
+  items:
+    - {title: Riparian plants in a free-flowing river network, url: "https://doi.org/10.6084/m9.figshare.32132824", text: "Figshare, 2026."}
+    - {title: Dryas octopetala in the Western Carpathians, url: "https://doi.org/10.6084/m9.figshare.34893531", text: "Figshare, 2026."}
+    - {title: Alps–Carpathians disjunction in alpine plants, url: "https://doi.org/10.5061/dryad.vdncjsz5w", text: "Dryad, 2025."}
+    - {title: "Rhododendron ferrugineum: AFLP data and sequence alignments", url: "https://doi.org/10.5281/zenodo.1120280", text: "Zenodo, 2018."}
+    - {title: "HyRAD-X: exome capture of ancient Abies alba DNA", url: "https://doi.org/10.5061/dryad.m94f4", text: "Dryad, 2018. Reads, alignments and SNPs."}
+    - {title: Freshwater organisms of tropical sky islands, url: "https://doi.org/10.5281/zenodo.1045808", text: "Zenodo, 2017."}
+    - {title: Maculinea alcon ecotypes, url: "https://doi.org/10.5281/zenodo.997959", text: "Zenodo, 2017."}
+    - {title: "Climatic niche evolution in Pyrgus butterflies", url: "https://doi.org/10.5061/dryad.sc613", text: "Dryad, 2017."}
+    - {title: "Trollius–Chiastocheta interaction", url: "https://doi.org/10.5061/dryad.640qp", text: "Dryad, 2016."}
+
+- group: Sequencing data (European Nucleotide Archive)
+  items:
+    - {title: "Does river topology shape genetic diversity? Insights from a comparative study of riparian plants in a free-flowing river network", url: "https://www.ebi.ac.uk/ena/browser/view/PRJEB112267", text: "PRJEB112267. RAD-seq, 1,592 runs, 2026. Deposited by the RIVERSCAPE consortium, Jagiellonian University."}
+    - {title: "Phylogeographic study of Dryas octopetala in Europe", url: "https://www.ebi.ac.uk/ena/browser/view/PRJEB129363", text: "PRJEB129363. RAD-seq, 272 runs, 2026. Deposited by me."}
+    - {title: "A hemispheric barrier shapes the diversification of migratory Belenois butterflies", url: "https://www.ebi.ac.uk/ena/browser/view/PRJEB97494", text: "PRJEB97494. RAD-seq, 56 runs, 2026. Deposited by Gerard Talavera's group, Institut Botànic de Barcelona."}
+    - {title: "A north-south hemispheric migratory divide in butterflies", url: "https://www.ebi.ac.uk/ena/browser/view/PRJEB80315", text: "PRJEB80315. RAD-seq, 256 runs, 2025. Deposited by Gerard Talavera's group, Institut Botànic de Barcelona."}
+    - {title: "A trans-oceanic flight of over 4,200 km by painted lady butterflies (phylogeography)", url: "https://www.ebi.ac.uk/ena/browser/view/PRJEB57763", text: "PRJEB57763. RAD-seq, 130 runs, 2023. Deposited by Gerard Talavera's group, Institut Botànic de Barcelona."}
+    - {title: "A trans-oceanic flight of over 4,200 km by painted lady butterflies (pollen metabarcoding)", url: "https://www.ebi.ac.uk/ena/browser/view/PRJEB57731", text: "PRJEB57731. Amplicons, 3 runs, 2023. Deposited by Gerard Talavera's group, Institut Botànic de Barcelona."}
+    - {title: "Pollen metabarcoding reveals the origin and multigenerational migratory pathway of an intercontinental-scale butterfly outbreak", url: "https://www.ebi.ac.uk/ena/browser/view/PRJEB61277", text: "PRJEB61277. Amplicons, 264 runs, 2023. Deposited by Gerard Talavera's group, Institut Botànic de Barcelona."}
+    - {title: "Genomic phylogeography of Herpetofauna", url: "https://www.ebi.ac.uk/ena/browser/view/PRJNA949685", text: "PRJNA949685. RAD-seq, 762 runs, 2023. Deposited by Christophe Dufresnes's group, Nanjing Forestry University."}
+    - {title: "Assessing the impact of USER-treatment on hyRAD capture applied to ancient DNA", url: "https://www.ebi.ac.uk/ena/browser/view/PRJEB50952", text: "PRJEB50952. Target capture, 98 runs, 2022. Deposited by Ludovic Orlando's group, Toulouse."}
+    - {title: "Performance and automation of ancient DNA capture with RNA hyRAD probes.", url: "https://www.ebi.ac.uk/ena/browser/view/PRJEB43744", text: "PRJEB43744. Ancient horse DNA, 99 runs, 2021. Deposited by Ludovic Orlando's group, Toulouse."}
+    - {title: "The origins and spread of domestic horses from the Western Eurasian steppes", url: "https://www.ebi.ac.uk/ena/browser/view/PRJEB44430", text: "PRJEB44430. Ancient genomes, 1,966 runs, 2021. Deposited by Ludovic Orlando's group, Toulouse."}
+    - {title: "Contrasting evolutionary origins of two mountain endemics: Saxifraga wahlenbergii (Western Carpathians) and S. styriaca (Eastern Alps)", url: "https://www.ebi.ac.uk/ena/browser/view/PRJEB29399", text: "PRJEB29399. Amplicons, 58 runs, 2019. Deposited by me."}
+    - {title: "Tracking long-distance Vanessa cardui migrations by pollen metabarcoding", url: "https://www.ebi.ac.uk/ena/browser/view/PRJEB26439", text: "PRJEB26439. Amplicons, 47 runs, 2018. Deposited by me."}
+    - {title: "Phylogenomic study on the Chiastocheta genus (Diptera: Anthomyiidae) using RAD-sequencing", url: "https://www.ebi.ac.uk/ena/browser/view/PRJEB23593", text: "PRJEB23593. RAD-seq, 290 runs, 2017. Deposited by me."}
+    - {title: "Primula tibetica Raw sequence reads", url: "https://www.ebi.ac.uk/ena/browser/view/PRJNA339808", text: "PRJNA339808. RAD-seq, 293 runs, 2016. Deposited by Nadir Alvarez's group, University of Lausanne."}
+
+- group: Reference databases
+  items:
+    - {title: "AntGeM: the genetic map of European ants", url: "https://www.mattiamenchetti.com/antgem/", text: "DNA barcode reference library covering 506 species. Built by Mattia Menchetti and colleagues; I am a co-author."}

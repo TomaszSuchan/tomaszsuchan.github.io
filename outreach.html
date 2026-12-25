@@ -1,0 +1,19 @@
+---
+layout: page
+title: Outreach
+description: Media coverage of research by Tomasz Suchan and co-authors, in Polish and international media.
+---
+<p>Media coverage of my papers and those I have co-authored, listed under the paper they report on.</p>
+<ul class="toc">
+{% for s in site.data.outreach %}{% assign p = site.data.publications | where: "doi", s.doi | first %}<li><a href="#{{ s.id }}">{{ p.title | markdownify | remove: "<p>" | remove: "</p>" | strip }}</a></li>
+{% endfor %}</ul>
+{% for s in site.data.outreach %}
+{% assign p = site.data.publications | where: "doi", s.doi | first %}
+<section class="story" id="{{ s.id }}">
+<h2>{{ p.title | markdownify | remove: "<p>" | remove: "</p>" | strip }}</h2>
+<p><span class="muted">{{ p.authors }} ({{ p.year }})</span><br><em>{{ p.journal }}</em>{% if p.volume %} {{ p.volume }}{% endif %} · <a href="https://doi.org/{{ s.doi }}">doi:{{ s.doi }}</a></p>
+{% include press.html title="Nauka w Polsce / Science in Poland (PAP)" items=s.pap %}
+{% include press.html title="Polish media" items=s.polish %}
+{% include press.html title="International media" items=s.international %}
+</section>
+{% endfor %}

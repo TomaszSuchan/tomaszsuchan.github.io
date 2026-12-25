@@ -1,0 +1,363 @@
+# Newest first. Copy an entry, edit it, commit: the site rebuilds itself.
+# *asterisks* give italics. 'topics' puts a paper on the Research page:
+# relicts, ancient-dna, methods, edna, migration, divides, conservation, interactions, amphibians, bioinformatics.
+# methods = museomics: hyRAD and museum specimens. ancient-dna = sediments, bones, plant remains.
+
+- authors: "Surmacz, B., Rodríguez-González, P. M., Jansson, R., Suchan, T. & Pielech, R."
+  year: 2026
+  title: "Does river topology shape genetic diversity? Insights from a comparative study of riparian plants in a free-flowing river network"
+  journal: "New Phytologist"
+  doi: "10.1111/nph.71821"
+  topics: [conservation]
+
+- authors: "Janiczek, A., Suchan, T., Zasadni, J., Kłapyta, P. & Ronikier, M."
+  year: 2026
+  title: "Bedrock-driven segregation is the main factor shaping local genetic structure of *Dryas octopetala* in the Western Carpathians"
+  journal: "Alpine Botany"
+  doi: "10.1007/s00035-026-00380-4"
+  topics: [relicts]
+  selected: true
+
+- authors: "Menchetti, M., Schifani, E., García, F., Schär, S., Sbrega, E., Balević, N., …, Suchan, T., … & Vila, R."
+  year: 2026
+  title: "DNA barcode reference library for European ants: a roadmap for phylogeography and species discovery"
+  journal: "Molecular Ecology Resources"
+  volume: "26, e70135"
+  doi: "10.1111/1755-0998.70135"
+  topics: []
+
+- authors: "Janiczek, A., Palahí, A., Dapporto, L., Díaz, G., Nazari, V., García-Berro, A., Bahleman, F., Collins, S. C., Akite, P., Braby, M. F., Backström, N., Vila, R., Suchan, T. & Talavera, G."
+  year: 2026
+  title: "An equatorial hemispheric barrier shapes the diversification of migratory *Belenois* butterflies"
+  journal: "Molecular Ecology"
+  volume: "35, e70310"
+  doi: "10.1111/mec.70310"
+  topics: [divides]
+
+- authors: "García-Berro, A., Shipilina, D., Backström, N., Suchan, T., Palahí, A., Collins, S. C., Martins, D. J., Pierce, N. E., Vila, R. & Talavera, G."
+  year: 2025
+  title: "A north-south hemispheric migratory divide in the butterfly *Vanessa cardui*"
+  journal: "Nature Communications"
+  volume: "16, 11341"
+  doi: "10.1038/s41467-025-67185-7"
+  topics: [divides]
+  selected: true
+
+- authors: "Cao, B., Phurbu, D., Ralaiveloarisoa, A., Liimatainen, K., Niskanen, T., Ramírez-Cruz, V., …, Suchan, T., … & Zhao, R.-L."
+  year: 2025
+  title: "Fungal diversity notes 1919–2016: Taxonomic and phylogenetic contributions to fungal taxa"
+  journal: "Fungal Diversity"
+  volume: "132, 425–651"
+  doi: "10.1007/s13225-025-00556-z"
+  topics: []
+
+- authors: "Ambu, J., Litvinchuk, S. N., Caballero-Díaz, C., Nicieza, A., Velo-Anton, G., Gonçalves, H., Martínez-Freiría, F., Martínez-Gil, H., Beltrán, J. F., Donaire-Barroso, D., Hernandez, A., Suchan, T., Crochet, P.-A., Martínez-Solano, Í. & Dufresnes, C."
+  year: 2025
+  title: "Genomic, phenotypic and environmental correlates of speciation in the midwife toads (*Alytes*)"
+  journal: "Molecular Ecology"
+  volume: "34, e17736"
+  doi: "10.1111/mec.17736"
+  topics: [amphibians]
+
+- authors: "Janiczek, A., Suchan, T., Paul, W., IntraBioDiv Consortium & Ronikier, M."
+  year: 2025
+  title: "Spatial discontinuity of mountain systems and genetic structure of alpine plants: the Alps–Carpathians disjunction in a comparative phylogeographical context"
+  journal: "Journal of Biogeography"
+  volume: "52, e15122"
+  doi: "10.1111/jbi.15122"
+  topics: [relicts]
+
+- authors: "Surmacz, B., González, P., Jansson, R., Suchan, T. & Pielech, R."
+  year: 2025
+  title: "Global-scale analysis reveals importance of environment and species traits in spatial patterns of riparian plants' genetic diversity"
+  journal: "Global Ecology and Biogeography"
+  volume: "34, e70010"
+  doi: "10.1111/geb.70010"
+  topics: [conservation]
+
+- authors: "Dufresnes, C., Lukanov, S., Gippner, S., Ambu, J., Strachinis, I., Arsovski, D., …, Suchan, T., … & Jablonski, D."
+  year: 2025
+  title: "Historical biogeography and systematics of yellow-bellied toads (*Bombina variegata*), with the description of a new subspecies from the Balkans"
+  journal: "Vertebrate Zoology"
+  volume: "75, 1–30"
+  doi: "10.3897/vz.75.e138687"
+  topics: [amphibians]
+
+- authors: "Dufresnes, C., Jablonski, D., Ambu, J., Prasad, V. K., Bala Gautam, K., Kamei, R. G., …, Suchan, T., … & Poyarkov, N. A."
+  year: 2025
+  title: "Speciation and historical invasions of the Asian black-spined toad (*Duttaphrynus melanostictus*)"
+  journal: "Nature Communications"
+  volume: "16, 298"
+  doi: "10.1038/s41467-024-54933-4"
+  topics: [amphibians]
+
+- authors: "Łubek, A., Wierzcholska, S., Dyderski, M. K., Horodecki, P., Kamczyc, J., Malicki, M., Pietras, M., Skorupski, M., Sobczak, T., Suchan, T. & Jagodziński, A. M."
+  year: 2024
+  title: "Cryptogams species diversity of mountain forest springs of the Stołowe Mountains National Park"
+  journal: "Acta Mycologica"
+  volume: "59, 193966"
+  doi: "10.5586/am/193966"
+  topics: [conservation]
+
+- authors: "Rosche, C., Broennimann, O., Novikov, A., Mrázová, V., Boiko, G. V., Danihelka, J., …, Suchan, T., … & Mráz, P."
+  year: 2024
+  title: "Herbarium specimens reveal a cryptic invasion of polyploid *Centaurea stoebe* in Europe"
+  journal: "New Phytologist"
+  volume: "245, 392–405"
+  doi: "10.1111/nph.20212"
+  topics: [relicts]
+
+- authors: "Suchan, T., Bataille, C. P., Reich, M. S., Toro-Delgado, E., Vila, R., Pierce, N. E. & Talavera, G."
+  year: 2024
+  title: "A trans-oceanic flight of over 4,200 km by painted lady butterflies"
+  journal: "Nature Communications"
+  volume: "15, 5205"
+  doi: "10.1038/s41467-024-49079-2"
+  topics: [migration]
+  selected: true
+
+- authors: "Gorki, J. L., Suchan, T. & Talavera, G."
+  year: 2024
+  title: "Protocol to sequence markers from pollen grains carried by long-range migratory butterflies using metabarcoding"
+  journal: "STAR Protocols"
+  volume: "5, 103012"
+  doi: "10.1016/j.xpro.2024.103012"
+  topics: [migration]
+
+- authors: "Gorki, J. L., López-Mañas, R., Sáez, L., Menchetti, M., Shapoval, N., Andersen, A., …, Suchan, T. & Talavera, G."
+  year: 2024
+  title: "Pollen metabarcoding reveals the origin and multigenerational migratory pathway of an intercontinental-scale butterfly outbreak"
+  journal: "Current Biology"
+  volume: "34, 2684–2692.e6"
+  doi: "10.1016/j.cub.2024.05.037"
+  topics: [migration]
+  selected: true
+
+- authors: "Talavera, G., García-Berro, A., Talla, V. N., Ng'iru, I., Bahleman, F., Kébé, K., …, Suchan, T., … & Vila, R."
+  year: 2023
+  title: "The Afrotropical breeding grounds of the Palearctic-African migratory painted lady butterflies (*Vanessa cardui*)"
+  journal: "Proceedings of the National Academy of Sciences"
+  volume: "120, e2218280120"
+  doi: "10.1073/pnas.2218280120"
+  topics: [migration]
+  selected: true
+
+- authors: "Dufresnes, C., Ambu, J., Galán, P., Sequeira, F., Viesca, L., Choda, M., Álvarez, D., Alard, B., Suchan, T., Künzel, S., Martínez-Solano, I., Vences, M. & Nicieza, A."
+  year: 2023
+  title: "Delimiting phylogeographic diversity in the genomic era: application to an Iberian endemic frog"
+  journal: "Zoological Journal of the Linnean Society"
+  volume: "zlad170"
+  doi: "10.1093/zoolinnean/zlad170"
+  topics: [amphibians]
+
+- authors: "Ambu, J., Martínez-Solano, Í., Suchan, T., Hernandez, A., Wielstra, B., Crochet, P. A. & Dufresnes, C."
+  year: 2023
+  title: "Genomic phylogeography illuminates deep cyto-nuclear discordances in midwife toads (*Alytes*)"
+  journal: "Molecular Phylogenetics and Evolution"
+  volume: "107783"
+  doi: "10.1016/j.ympev.2023.107783"
+  topics: [amphibians]
+
+- authors: "Suchan, T., Chauvey, L., Poullet, M., Tonasso-Calvière, L., Schiavinato, S., Clavel, P., Clavel, B., Lepetz, S., Seguin-Orlando, A. & Orlando, L."
+  year: 2022
+  title: "Assessing the impact of USER-treatment on hyRAD capture applied to ancient DNA"
+  journal: "Molecular Ecology Resources"
+  volume: "22, 2262–2274"
+  doi: "10.1111/1755-0998.13619"
+  topics: [methods, ancient-dna]
+
+- authors: "Dufresnes, C., Brelsford, A., Jeffries, D. L., Mazepa, G., Suchan, T., Canestrelli, D., Fumagalli, L., Dubey, S., Martínez-Solano, I., Litvinchuk, S. N., Vences, M., Perrin, N. & Crochet, P-A."
+  year: 2021
+  title: "Mass of genes rather than master genes underlie the genomic architecture of amphibian speciation"
+  journal: "Proceedings of the National Academy of Sciences"
+  volume: "118, e2103963118"
+  doi: "10.1073/pnas.2103963118"
+  topics: [amphibians]
+
+- authors: "Dufresnes, C., Suchan, T., Smirnov, N., Denoël, M., Rosanov, J. M. & Litvinchuk, S. N."
+  year: 2021
+  title: "Revisiting a speciation classic: Comparative analyses support sharp but leaky transitions between *Bombina* toads"
+  journal: "Journal of Biogeography"
+  volume: "48, 548–560"
+  doi: "10.1111/jbi.14018"
+  topics: [amphibians]
+
+- authors: "Foremnik, K., Krawczyk, W., Surmacz, B., Malicki, M., Suchan, T., Gazda, A. & Pielech, R."
+  year: 2021
+  title: "Effects of forest stand structure on population of endangered orchid species *Cypripedium calceolus* L."
+  journal: "Journal for Nature Conservation"
+  volume: "64, 126089"
+  doi: "10.1016/j.jnc.2021.126089"
+  topics: [conservation]
+
+- authors: "Librado, P., Khan, N., Fages, A., Kusliy, M. A., Suchan, T., Tonasso-Calvière, L., … & Orlando, L."
+  year: 2021
+  title: "The origins and spread of domestic horses from the Western Eurasian steppes"
+  journal: "Nature"
+  volume: "598, 634–640"
+  doi: "10.1038/s41586-021-04018-9"
+  topics: [ancient-dna]
+  selected: true
+
+- authors: "Suchan, T., Kusliy, M. A., Khan, N., Chauvey, L., Tonasso-Calvière, L., Schiavinato, S., … & Orlando, L."
+  year: 2021
+  title: "Performance and automation of ancient DNA capture with RNA hyRAD probes"
+  journal: "Molecular Ecology Resources"
+  volume: "22, 891–907"
+  doi: "10.1111/1755-0998.13518"
+  topics: [methods, ancient-dna]
+  selected: true
+
+- authors: "Gauthier, J., Mouden, C., Suchan, T., Alvarez, N., Arrigo, N., Riou, C., Lemaitre, C. & Peterlongo, P."
+  year: 2020
+  title: "DiscoSnp-RAD: de novo detection of small variants for RAD-Seq population genomics"
+  journal: "PeerJ"
+  volume: "8, e9291"
+  doi: "10.7717/peerj.9291"
+  topics: [bioinformatics]
+
+- authors: "Crates, R., Olah, G., Adamski, M., Aitken, N., Banks, S., Ingwersen, D., Ranjard, L., Rayner, L., Stojanovic, D., Suchan, T., von Takach Dukai, B. & Heinsohn, R."
+  year: 2019
+  title: "Genomic impact of severe population decline in a nomadic songbird"
+  journal: "PLoS ONE"
+  volume: "14, e0223953"
+  doi: "10.1371/journal.pone.0223953"
+  topics: [methods, conservation]
+
+- authors: "Malicki, M., Pusz, W., Ronikier, M. & Suchan, T."
+  year: 2019
+  title: "Population characteristics, habitat and conservation status of *Rhododendron ferrugineum* L. (Ericaceae), a glacial relict new to Poland"
+  journal: "Acta Societatis Botanicorum Poloniae"
+  volume: "88, 3634"
+  doi: "10.5586/asbp.3634"
+  topics: [relicts, conservation]
+
+- authors: "Pusz, W., Malicki, M., Patejuk, K., Ronikier, M. & Suchan, T."
+  year: 2019
+  title: "First record of *Exobasidium rhododendri* (Fuckel) C.E. Cramer in Poland"
+  journal: "Acta Societatis Botanicorum Poloniae"
+  volume: "88, 3632"
+  doi: "10.5586/asbp.3632"
+  topics: [relicts]
+
+- authors: "Suchan, T., Malicki, M. & Ronikier, M."
+  year: 2019
+  title: "Relict populations and Central European glacial refugia: the case of *Rhododendron ferrugineum* (Ericaceae)"
+  journal: "Journal of Biogeography"
+  volume: "46, 392–404"
+  doi: "10.1111/jbi.13512"
+  topics: [relicts]
+  selected: true
+
+- authors: "Suchan, T., Talavera, G., Sáez, L., Ronikier, M. & Vila, R."
+  year: 2019
+  title: "Pollen metabarcoding as a tool for tracking long-distance insect migrations"
+  journal: "Molecular Ecology Resources"
+  volume: "19, 149–162"
+  doi: "10.1111/1755-0998.12948"
+  topics: [migration]
+
+- authors: "Tkach, N., Röser, M., Suchan, T., Cieślak, E., Schönswetter, P. & Ronikier, M."
+  year: 2019
+  title: "Contrasting evolutionary origins of two mountain endemics: *Saxifraga wahlenbergii* (Western Carpathians) and *S. styriaca* (Eastern Alps)"
+  journal: "BMC Evolutionary Biology"
+  volume: "19, 18"
+  doi: "10.1186/s12862-019-1355-x"
+  topics: [relicts]
+
+- authors: "Wierzgoń, M., Suchan, T. & Ronikier, M."
+  year: 2018
+  title: "Two additions to the moss flora of the South Shetland Islands in the maritime Antarctic"
+  journal: "Acta Societatis Botanicorum Poloniae"
+  volume: "87, 3598"
+  doi: "10.5586/asbp.3598"
+  topics: [relicts]
+
+- authors: "Gueuning, M., Suchan, T., Rutschmann, S., Gattolliat, J. L., Jamsari, J., Kamil, A. I., Pitteloud, C., Buerki, S., Balke, M., Sartori, M. & Alvarez, N."
+  year: 2017
+  title: "Elevation in tropical sky islands as the common driver in structuring genes and communities of freshwater organisms"
+  journal: "Scientific Reports"
+  volume: "7, 16089"
+  doi: "10.1038/s41598-017-16069-y"
+  topics: [interactions]
+
+- authors: "Koubínová, D., Dincă, V., Dapporto, L., Vodă, R., Suchan, T., Vila, R. & Alvarez, N."
+  year: 2017
+  title: "Genomics of extreme ecological specialists: multiple convergent evolution but no genetic divergence between ecotypes of *Maculinea alcon* butterflies"
+  journal: "Scientific Reports"
+  volume: "7, 13752"
+  doi: "10.1038/s41598-017-12938-8"
+  topics: [conservation, interactions]
+
+- authors: "Pitteloud, C., Arrigo, N., Suchan, T., Mastretta-Yanes, A., Vila, R., Dincă, V., Hernández-Roldán, J., Brockmann, E., Chittaro, Y., Kleckova, I., Fumagalli, L., Buerki, S., Pellissier, L. & Alvarez, N."
+  year: 2017
+  title: "Climatic niche evolution is faster in sympatric than allopatric lineages of the butterfly genus *Pyrgus*"
+  journal: "Proceedings of the Royal Society B"
+  volume: "284, 20170208"
+  doi: "10.1098/rspb.2017.0208"
+  topics: [interactions]
+
+- authors: "Schmid, S., Genevest, R., Gobet, E., Suchan, T., Sperisen, C., Tinner, W. & Alvarez, N."
+  year: 2017
+  title: "HyRAD-X, a versatile method combining exome capture and RAD sequencing to extract genomic information from ancient DNA"
+  journal: "Methods in Ecology and Evolution"
+  volume: "8, 1374–1388"
+  doi: "10.1111/2041-210X.12785"
+  topics: [methods, ancient-dna]
+
+- authors: "Suchan, T., Espindola, A., Rutschmann, S., Emerson, B. C., Gori, K., Dessimoz, C., Arrigo, N., Ronikier, M. & Alvarez, N."
+  year: 2017
+  title: "Assessing the potential of RAD-sequencing to resolve phylogenetic relationships within species radiations: the fly genus *Chiastocheta* (Diptera: Anthomyiidae) as a case study"
+  journal: "Molecular Phylogenetics and Evolution"
+  volume: "114, 189–198"
+  doi: "10.1016/j.ympev.2017.06.012"
+  topics: [interactions]
+
+- authors: "Gori, K., Suchan, T., Alvarez, N., Goldman, N. & Dessimoz, C."
+  year: 2016
+  title: "Clustering genes of common evolutionary history"
+  journal: "Molecular Biology and Evolution"
+  volume: "33, 1590–1605"
+  doi: "10.1093/molbev/msw038"
+  topics: [bioinformatics, interactions]
+
+- authors: "Ren, G., Mateo, R., Liu, J., Suchan, T., Alvarez, N., Guisan, A., Conti, E. & Salamin, N."
+  year: 2016
+  title: "Genetic consequences of Quaternary climatic oscillations in the Himalayas: *Primula tibetica* as a case study based on restriction site-associated DNA sequencing"
+  journal: "New Phytologist"
+  volume: "213, 1500–1512"
+  doi: "10.1111/nph.14221"
+  topics: [relicts]
+
+- authors: "Salgado, A., Suchan, T., Pellissier, L., Rasmann, S., Ducrest, A. L. & Alvarez, N."
+  year: 2016
+  title: "Differential phenotypic and genetic expression of defence compounds in a plant-herbivore interaction along elevation"
+  journal: "Royal Society Open Science"
+  volume: "3, 160226"
+  doi: "10.1098/rsos.160226"
+  topics: [interactions]
+
+- authors: "Suchan, T., Pitteloud, C., Gerasimova, N. S., Kostikova, A., Schmid, S., Arrigo, N., Pajkovic, M., Ronikier, M. & Alvarez, N."
+  year: 2016
+  title: "Hybridization capture using RAD probes (hyRAD), a new tool for performing genomic analyses on collection specimens"
+  journal: "PLoS ONE"
+  volume: "11, e0151651"
+  doi: "10.1371/journal.pone.0151651"
+  topics: [methods]
+  selected: true
+
+- authors: "Suchan, T. & Alvarez, N."
+  year: 2015
+  title: "Fifty years after Ehrlich and Raven, is there support for plant-insect coevolution as a major driver of species diversification?"
+  journal: "Entomologia Experimentalis et Applicata"
+  volume: "157, 98–112"
+  doi: "10.1111/eea.12348"
+  topics: [interactions]
+
+- authors: "Suchan, T., Beauverd, M., Trim, N. & Alvarez, N."
+  year: 2015
+  title: "Asymmetrical nature of the *Trollius-Chiastocheta* interaction: insights into the evolution of nursery pollination systems"
+  journal: "Ecology & Evolution"
+  volume: "5, 4766–4777"
+  doi: "10.1002/ece3.1544"
+  topics: [interactions]

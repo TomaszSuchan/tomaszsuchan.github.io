@@ -1,0 +1,10 @@
+{%- assign n = 0 -%}
+{%- for p in site.data.publications %}{% if p.topics contains include.topic %}{% assign n = n | plus: 1 %}{% endif %}{% endfor -%}
+{%- for p in site.data.publications_local %}{% if p.topics contains include.topic %}{% assign n = n | plus: 1 %}{% endif %}{% endfor -%}
+{%- if n > 0 -%}
+<details class="papers"><summary>Papers on this topic</summary>
+<ol class="pubs">
+{%- for p in site.data.publications %}{% if p.topics contains include.topic %}{% include pub.html p=p %}{% endif %}{% endfor -%}
+{%- for p in site.data.publications_local %}{% if p.topics contains include.topic %}{% include pub.html p=p %}{% endif %}{% endfor -%}
+</ol></details>
+{%- endif -%}

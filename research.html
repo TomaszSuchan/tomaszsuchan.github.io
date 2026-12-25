@@ -1,0 +1,24 @@
+---
+layout: page
+title: Research
+---
+{% for t in site.data.themes %}
+<section class="theme" id="{{ t.id }}">
+  <div>
+    <h2>{{ t.title }}</h2>
+    {{ t.text | markdownify }}
+    {% include topic-pubs.html topic=t.id %}
+  </div>
+  {% include photo.html file=t.photo alt=t.photo_alt %}
+</section>
+{% endfor %}
+<section class="theme" id="other">
+  <div>
+    <h2>Other work</h2>
+    <p>I have worked on plant–insect coevolution, starting with the globeflower (<em>Trollius europaeus</em>) and its <em>Chiastocheta</em> flies, the subject of my PhD. On the computational side, I contributed to tools for calling variants from RAD-seq data and for clustering genes by their evolutionary history.</p>
+    <details class="papers"><summary>Papers on this topic</summary>
+    <ol class="pubs">{% for p in site.data.publications %}{% if p.topics contains "interactions" or p.topics contains "bioinformatics" %}{% include pub.html p=p %}{% endif %}{% endfor %}</ol></details>
+  </div>
+</section>
+
+<p>Funded projects, with their aims and papers, are on the <a href="{{ '/projects.html' | relative_url }}">Projects page</a>.</p>

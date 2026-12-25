@@ -1,0 +1,55 @@
+- authors: "Janiczek, A., Izworska, K., Suchan, T. & Ronikier, M."
+  year: 2024
+  title: "sedaDNA – przeszłość środowiska zapisana w kodzie genetycznym"
+  title_en: "sedaDNA – nature's past recorded in the genetic code"
+  journal: "Kosmos"
+  volume: "73, 543–557"
+  doi: "10.12775/KOSMOS.2024.004"
+  note: "in Polish with English abstract"
+  topics: [relicts, ancient-dna]
+
+- authors: "Janik, P., Malicki, M., Ronikier, A., Suchan, T."
+  year: 2023
+  title: "Nowe stanowisko *Clathrus archeri* (Phallaceae, Agaricomycetes) w Karkonoskim Parku Narodowym"
+  title_en: "New locality of *Clathrus archeri* (Phallaceae, Agaricomycetes) in the Karkonosze National Park"
+  journal: "Fragmenta Floristica et Geobotanica Polonica"
+  volume: "28, 188–191"
+  doi: "10.35535/ffgp-2023-0011"
+  note: "in Polish with English summary"
+  topics: []
+
+- authors: "Suchan, T. & Malicki, M."
+  year: 2011
+  title: "*Fumaria schleicheri* (Fumariaceae) – gatunek wymarły na Dolnym Śląsku"
+  title_en: "*Fumaria schleicheri* (Fumariaceae) – a species extinct in Lower Silesia"
+  journal: "Acta Botanica Silesiaca Suppl."
+  volume: "1, 123–125"
+  note: "in Polish with English summary"
+  topics: []
+
+- authors: "Suchan, T. & Malicki, M."
+  year: 2011
+  title: "*Fumaria vaillantii* (Fumariaceae) na Dolnym Śląsku – gatunek zagrożony albo nierozpoznawany"
+  title_en: "*Fumaria vaillantii* (Fumariaceae) in Lower Silesia – a species endangered or not recognized"
+  journal: "Acta Botanica Silesiaca Suppl."
+  volume: "1, 126–128"
+  note: "in Polish with English summary"
+  topics: []
+
+- authors: "Kadej, M., Ruta, R., Malkiewicz, A., Smolis, A., Stelmaszczyk, R., Tarnawski, D., Żuk, K., Kania, J. & Suchan, T."
+  year: 2007
+  title: "Nowe dane o występowaniu pachnicy dębowej *Osmoderma eremita* (Scopoli, 1763) (Coleoptera, Scarabaeidae) na Dolnym Śląsku"
+  title_en: "New data on the distribution of the hermit beetle *Osmoderma eremita* (Scopoli, 1763) (Coleoptera, Scarabaeidae) in Lower Silesia"
+  journal: "Przyroda Sudetów"
+  volume: "10, 135–150"
+  note: "in Polish with German summary"
+  topics: []
+
+- authors: "Tarnawski, D., Suchan, T. & Janoszek, M."
+  year: 2007
+  title: "Nowe stanowiska *Ampedus suecicus* (Palm, 1976) i *Sericus subaeneus* (Redtenbacher, 1842) (Coleoptera: Elateridae) w Górach Stołowych"
+  title_en: "New localities of *Ampedus suecicus* (Palm, 1976) and *Sericus subaeneus* (Redtenbacher, 1842) (Coleoptera: Elateridae) in the Stołowe Mountains"
+  journal: "Przyroda Sudetów"
+  volume: "10, 133–134"
+  note: "in Polish with German summary"
+  topics: []

@@ -1,0 +1,15 @@
+{%- assign x = include.p -%}
+{%- assign news = nil -%}
+{%- if x.doi -%}{%- assign news = site.data.outreach | where: "doi", x.doi | first -%}{%- endif -%}
+<li>
+<span class="pub-title">{{ x.title | markdownify | remove: "<p>" | remove: "</p>" | strip }}</span>
+{%- if x.title_en %} <span class="pub-en">[{{ x.title_en | markdownify | remove: "<p>" | remove: "</p>" | strip }}]</span>{% endif %}
+<span class="pub-authors">{{ x.authors | replace: "Suchan, T.", "<strong>Suchan, T.</strong>" }} ({{ x.year }})</span>
+<span class="pub-venue">{% if x.journal_plain %}{{ x.journal_plain }}{% else %}<em>{{ x.journal }}</em>{% if x.volume %} {{ x.volume }}{% endif %}{% endif %}{% if x.note %} · {{ x.note }}{% endif %}</span>
+{%- if x.doi or x.url %}
+<span class="pub-links">
+{%- if x.doi %}<a href="https://doi.org/{{ x.doi }}">doi:{{ x.doi }}</a>{% endif -%}
+{%- if x.url %}<a href="{{ x.url }}">Link</a>{% endif -%}
+{%- if news %}<a href="{{ '/outreach.html' | relative_url }}#{{ news.id }}">In the news</a>{% endif -%}
+</span>{% endif %}
+</li>

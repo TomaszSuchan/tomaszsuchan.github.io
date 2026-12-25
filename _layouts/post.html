@@ -1,0 +1,10 @@
+---
+layout: default
+---
+<article class="wrap page post">
+<h1>{{ page.title | markdownify | remove: "<p>" | remove: "</p>" | strip }}</h1>
+<p class="muted"><time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: "%-d %B %Y" }}</time></p>
+{% if page.image %}{% include photo.html file=page.image alt=page.image_alt shape="landscape" %}{% endif %}
+{{ content }}
+<p><a href="{{ '/news.html' | relative_url }}">All news</a></p>
+</article>

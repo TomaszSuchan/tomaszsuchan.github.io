@@ -1,0 +1,32 @@
+---
+layout: page
+title: Projects
+---
+<p>Funded projects, with their aims and the papers reported under them.</p>
+{% for g in site.data.projects %}
+<h2 id="{{ g.id }}">{{ g.group }}</h2>
+{% for i in g.items %}
+<section class="project" id="{{ i.id }}">
+<div class="project-years">{{ i.years }}</div>
+<div>
+<h3>{{ i.title | markdownify | remove: "<p>" | remove: "</p>" | strip }}</h3>
+<p class="muted">{{ i.role }}{% if i.partners %} · {{ i.partners | markdownify | remove: "<p>" | remove: "</p>" | strip }}{% endif %}{% if i.funder %}<br>{{ i.funder }}{% endif %}</p>
+{{ i.aim | markdownify }}
+{% if i.url or i.funder_url %}<p>{% if i.funder_url %}<a href="{{ i.funder_url }}">Funder’s page</a>{% endif %}{% if i.url and i.funder_url %} · {% endif %}{% if i.url %}<a href="{{ i.url }}">Project page</a>{% endif %}</p>{% endif %}
+{% if i.papers or i.chapters %}<details class="papers"><summary>Papers from this project</summary>
+<ol class="pubs">
+{%- for d in i.papers -%}
+{%- assign p = site.data.publications | where: "doi", d | first -%}
+{%- unless p %}{% assign p = site.data.publications_local | where: "doi", d | first %}{% endunless -%}
+{%- include pub.html p=p -%}
+{%- endfor -%}
+{%- for c in i.chapters -%}
+{%- assign p = site.data.books | where: "id", c | first -%}
+{%- unless p %}{% assign p = site.data.conferences | where: "id", c | first %}{% endunless -%}
+{%- include pub.html p=p -%}
+{%- endfor -%}
+</ol></details>{% endif %}
+</div>
+</section>
+{% endfor %}
+{% endfor %}

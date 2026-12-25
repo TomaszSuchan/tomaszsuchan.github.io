@@ -1,0 +1,42 @@
+title: Tomasz Suchan
+description: Evolutionary biologist at the Institute of Geography and Spatial Organization, Polish Academy of Sciences, Kraków. Phylogeography, insect migration, ancient and museum DNA.
+url: "https://tomaszsuchan.github.io"
+baseurl: ""
+lang: en
+email: t.suchan@igipz.pan.pl
+
+# Pages shown in the top menu
+nav:
+  - {title: Home, url: /}
+  - {title: Research, url: /research.html}
+  - {title: Projects, url: /projects.html}
+  - {title: Publications, url: /publications.html}
+  - {title: "Software & data", url: /resources.html}
+  - {title: Outreach, url: /outreach.html}
+  - {title: News, url: /news.html}
+  - {title: CV, url: /cv.html}
+
+profiles:
+  - {title: Google Scholar, url: "https://scholar.google.com/citations?user=Mr1TFHAAAAAJ"}
+  - {title: ORCID, url: "https://orcid.org/0000-0002-0811-8754"}
+  - {title: ResearchGate, url: "https://www.researchgate.net/profile/Tomasz_Suchan"}
+  - {title: Scopus, url: "https://www.scopus.com/authid/detail.uri?authorId=56841533000"}
+  - {title: Web of Science, url: "https://publons.com/researcher/1631263/tomasz-suchan"}
+  - {title: GitHub, url: "https://github.com/TomaszSuchan"}
+
+# Social accounts, shown on the News page and in the footer once filled in, e.g.
+#   - {title: Instagram, url: "https://www.instagram.com/yourname"}
+#   - {title: Bluesky, url: "https://bsky.app/profile/yourname.bsky.social"}
+social: []
+
+permalink: /news/:year/:title.html
+defaults:
+  - scope: {path: "", type: posts}
+    values: {layout: post}
+feed:
+  path: /feed.xml
+
+plugins:
+  - jekyll-feed
+  - jekyll-sitemap
+exclude: [Gemfile, Gemfile.lock, README.md, vendor, scripts]

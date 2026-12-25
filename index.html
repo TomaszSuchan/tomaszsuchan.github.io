@@ -1,0 +1,40 @@
+---
+layout: default
+title: Home
+---
+{% include photo.html file="hero.jpg" alt="Rocky peaks in cloud above autumn mountain grassland" shape="wide" %}
+<div class="wrap page">
+<div class="intro">
+  {% include photo.html file="portrait.jpg" alt="Tomasz Suchan" shape="square" %}
+  <div>
+    <h1>Tomasz Suchan</h1>
+    <p class="lead">I am an evolutionary biologist at the S. Leszczycki Institute of Geography and Spatial Organization, Polish Academy of Sciences, based in Kraków. I work in <a href="https://www.igipz.pan.pl/member/show/michal_slowinski.html">Michał Słowiński</a>'s group, the Past Landscape Dynamic Laboratory.</p>
+    <p>I use DNA to reconstruct where plants and animals came from and how they move: alpine plants that outlived the ice ages in small refugia, butterflies that cross the Sahara and the Atlantic, and horses that spread from the steppes 4,000 years ago. Much of this work depends on degraded DNA from herbaria, museum drawers, sediments and bones, so I also develop laboratory methods and analysis pipelines for it.</p>
+    <p><a href="https://zakladbotaniki.uwr.edu.pl/dr-marek-malicki/">Marek Malicki</a> (University of Wrocław) is my collaborator on glacial relicts and consortium partner in the <a href="{{ '/projects.html' | relative_url }}#grip">GRIP</a> project.</p>
+    <p><a href="{{ '/cv.html' | relative_url }}">CV</a> · <a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
+  </div>
+</div>
+
+<h2>Research</h2>
+<div class="themes">
+{% for t in site.data.themes %}
+<div>
+  {% include photo.html file=t.photo alt=t.photo_alt %}
+  <h3><a href="{{ '/research.html' | relative_url }}#{{ t.id }}">{{ t.title }}</a></h3>
+  <p>{{ t.short }}</p>
+</div>
+{% endfor %}
+</div>
+
+<h2>News</h2>
+<ul class="news">
+{% for post in site.posts limit:3 %}<li><time datetime="{{ post.date | date: "%Y-%m-%d" }}">{{ post.date | date: "%-d %B %Y" }}</time><a href="{{ post.url | relative_url }}">{{ post.title | markdownify | remove: "<p>" | remove: "</p>" | strip }}</a></li>
+{% endfor %}</ul>
+<p><a href="{{ '/news.html' | relative_url }}">All news</a></p>
+
+<h2>Selected publications</h2>
+<ol class="pubs">
+{% for p in site.data.publications %}{% if p.selected %}{% include pub.html p=p %}{% endif %}{% endfor %}
+</ol>
+<p><a href="{{ '/publications.html' | relative_url }}">All publications</a></p>
+</div>
