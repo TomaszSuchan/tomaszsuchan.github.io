@@ -141,15 +141,6 @@
       aim: "To trace the evolution and past ranges of Antarctic land organisms through the phylogeography of endemic mosses."
       papers: ["10.5586/asbp.3598"]
 
-    - id: sex-chromosomes
-      funder_url: https://data.snf.ch/grants/grant/147625
-      years: 2016–2018
-      title: "The evolutionary genomics of recombining sex chromosomes"
-      role: "Team member"
-      funder: "Swiss National Science Foundation, Sinergia, CRSII3_147625"
-      partners: "with John Pannell, University of Lausanne; PIs Nicolas Perrin, Mark Kirkpatrick and John Pannell"
-      aim: "To combine evolutionary models with genetic and genomic studies of young sex chromosomes in non-model organisms."
-
     - id: range-contraction
       funder_url: https://data.snf.ch/grants/grant/144870
       years: 2014–2016
