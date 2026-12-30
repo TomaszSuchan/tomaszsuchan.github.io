@@ -38,7 +38,11 @@
       <li><a href="{{ p.url }}">{{ p.title }}</a></li>
     {%- endfor %}
     </ul>
+    <p class="stats-note">Visits are counted with Cloudflare Web Analytics, without cookies.</p>
   </div>
 </footer>
+{%- if jekyll.environment == "production" %}
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "fc2d4915f51c44f2b9d47a6c509080e8"}'></script><!-- End Cloudflare Web Analytics -->
+{%- endif %}
 </body>
 </html>
