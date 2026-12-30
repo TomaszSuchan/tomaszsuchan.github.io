@@ -1,5 +1,17 @@
 # Conference abstracts, talks and posters, newest first. Same fields as books.yml;
 # "note" says whether it was a talk or a poster.
+- authors: "Janiczek, A., Suchan, T., White, D. M. & Ronikier, M."
+  year: 2026
+  title: "Between the mountains and the polar zone: biogeography and evolutionary history of *Dryas octopetala* L."
+  journal_plain: "Alpine plants: evolution and challenges of life at high altitudes, Botanical Garden Munich-Nymphenburg, Munich, Germany, 5–8 July 2026"
+  note: talk
+
+- authors: "Ronikier, M. & Suchan, T."
+  year: 2026
+  title: "Alpine plants in the Carpathians: a high-mountain comparative phylogeography"
+  journal_plain: "Alpine plants: evolution and challenges of life at high altitudes, Botanical Garden Munich-Nymphenburg, Munich, Germany, 5–8 July 2026"
+  note: talk
+
 - authors: "Suchan, T."
   year: 2026
   title: "Using museum genomics to guide conservation of the Apollo butterfly in Central Europe"
