@@ -2,14 +2,16 @@
 # 'photo' is a file in assets/images/. An empty frame is shown until it exists.
 
 - id: relicts
-  title: Glacial relicts and mountain plants
+  title: Phylogeography of arctic-alpine organisms
   photo: theme-relicts.jpg
   photo_alt: Alpine speedwell, Veronica alpina, among rocks
-  short: How arctic-alpine plants survived the ice ages, and what isolated populations tell us about the past of Europe's mountains.
+  short: How arctic-alpine organisms survived the ice ages, and what isolated populations tell us about the past of Europe's mountains.
   text: |
     Small, isolated populations of mountain plants are the survivors of much larger populations that existed in the last glaciation. In the Karkonosze Mountains we showed that *Rhododendron ferrugineum*, long suspected of having been planted, is a glacial relict and native to Poland. I also collaborate on a project that uses ancient DNA from lake sediments to reconstruct how the flora of the Tatra Mountains and the Sudetes has changed since the last glaciation ([PIONEER](/projects.html#pioneer)).
 
     Since 2025 the [GRIP](/projects.html#grip) project, funded by the National Science Centre (NCN), has extended this approach to the mountain flora of the older, lower massifs north of the Alps, such as the Sudetes. [Marek Malicki](https://zakladbotaniki.uwr.edu.pl/dr-marek-malicki/) from the University of Wrocław is the consortium partner. We use the genomes of living relict plants to estimate when populations separated and how their sizes changed through time.
+
+    My work on this theme currently focuses on plants, but will also include groups of closely interacting organisms, such as fungi (*Marasmius*) and leaf-mining moths (*Stigmella*) associated with *Dryas*.
 
 - id: ancient-dna
   title: Ancient DNA
